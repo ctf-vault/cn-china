@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: d3ctf-2023
+competition_id: d3ctf
+year: 2023
+name: D3CTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-04-28'
+  end: '2023-04-30'
+statistics:
+  participant_count: 57
+  challenge_count: null
+references:
+- title: CTFtime event 1885
+  url: https://ctftime.org/event/1885/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/D3CTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

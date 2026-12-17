@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: d3ctf-2025
+competition_id: d3ctf
+year: 2025
+name: D3CTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-05-30'
+  end: '2025-05-31'
+statistics:
+  participant_count: 126
+  challenge_count: null
+references:
+- title: CTFtime event 2770
+  url: https://ctftime.org/event/2770/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/D3CTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

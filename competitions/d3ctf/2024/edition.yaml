@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: d3ctf-2024
+competition_id: d3ctf
+year: 2024
+name: D3CTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-04-26'
+  end: '2024-04-28'
+statistics:
+  participant_count: 83
+  challenge_count: null
+references:
+- title: CTFtime event 2276
+  url: https://ctftime.org/event/2276/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/D3CTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

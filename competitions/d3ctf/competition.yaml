@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: d3ctf
+name: D3CTF
+country: CN
+organizer:
+  name: D^3CTF Organizers
+  website: null
+website: https://d3c.tf/
+description: D3CTF is a capture-the-flag competition organised by D^3CTF Organizers. The archive contains 4 edition(s), from 2022 to 2025.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/387/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1554
+  url: https://ctftime.org/event/1554/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1885
+  url: https://ctftime.org/event/1885/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2276
+  url: https://ctftime.org/event/2276/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2770
+  url: https://ctftime.org/event/2770/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/D3CTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

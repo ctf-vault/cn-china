@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: starctf-2018
+competition_id: starctf
+year: 2018
+name: '*CTF 2018'
+status: completed
+verification: verified
+dates:
+  start: '2018-04-21'
+  end: '2018-04-23'
+statistics:
+  participant_count: 20
+  challenge_count: null
+references:
+- title: CTFtime event 614
+  url: https://ctftime.org/event/614/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/StarCTF/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

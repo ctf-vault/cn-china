@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: starctf
+name: '*CTF'
+country: CN
+organizer:
+  name: '******'
+  website: http://www.fudan.edu.cn/
+website: http://starctf2023.xctf.org.cn/
+description: '*CTF is a capture-the-flag competition organised by ******. The archive contains 5 edition(s), from 2018 to 2023.'
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/253/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 614
+  url: https://ctftime.org/event/614/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 778
+  url: https://ctftime.org/event/778/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1242
+  url: https://ctftime.org/event/1242/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1609
+  url: https://ctftime.org/event/1609/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2045
+  url: https://ctftime.org/event/2045/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/StarCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

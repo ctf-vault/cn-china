@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: bctf
+edition_year: 2018
+division_id: null
+name: Main
+original_name: '2018'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2018-11-27'
+  end: '2018-11-28'
+statistics:
+  challenge_count: 6
+  participant_count: 71
+references:
+- title: CTFtime event 708
+  url: https://ctftime.org/event/708/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BCTF/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

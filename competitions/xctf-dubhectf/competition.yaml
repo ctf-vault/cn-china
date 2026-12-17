@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: xctf-dubhectf
+name: XCTF-DubheCTF
+country: CN
+organizer:
+  name: 天枢 Dubhe
+  website: null
+website: https://dubhectf2024.xctf.org.cn/
+description: XCTF-DubheCTF is a capture-the-flag competition organised by 天枢 Dubhe. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1067/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2279
+  url: https://ctftime.org/event/2279/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/XCTF-DubheCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

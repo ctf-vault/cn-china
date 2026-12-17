@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: xctf-dubhectf
+edition_year: 2024
+division_id: null
+name: Main
+original_name: '2024'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2024-03-16'
+  end: '2024-03-18'
+statistics:
+  challenge_count: 24
+  participant_count: null
+references:
+- title: CTFtime event 2279
+  url: https://ctftime.org/event/2279/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/XCTF-DubheCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

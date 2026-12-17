@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: tpctf-2023
+competition_id: tpctf
+year: 2023
+name: TPCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-11-25'
+  end: '2023-11-27'
+statistics:
+  participant_count: 24
+  challenge_count: null
+references:
+- title: CTFtime event 2161
+  url: https://ctftime.org/event/2161/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TPCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

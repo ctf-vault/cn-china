@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: tpctf
+name: TPCTF
+country: CN
+organizer:
+  name: TP-Link
+  website: null
+website: https://tpctf2025.xctf.org.cn/
+description: TPCTF is a capture-the-flag competition organised by TP-Link. The archive contains 2 edition(s), from 2023 to 2025.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1016/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2161
+  url: https://ctftime.org/event/2161/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2645
+  url: https://ctftime.org/event/2645/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TPCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

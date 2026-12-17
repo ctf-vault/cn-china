@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: susctf-2025
+competition_id: susctf
+year: 2025
+name: SUSCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-01-11'
+  end: '2025-01-13'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 2620
+  url: https://ctftime.org/event/2620/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SUSCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

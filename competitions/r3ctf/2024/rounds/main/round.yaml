@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: r3ctf
+edition_year: 2024
+division_id: null
+name: Main
+original_name: '2024'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2024-06-08'
+  end: '2024-06-10'
+statistics:
+  challenge_count: 33
+  participant_count: 40
+references:
+- title: CTFtime event 2273
+  url: https://ctftime.org/event/2273/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/R3CTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

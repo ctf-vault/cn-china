@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: r3ctf
+name: R3CTF
+country: CN
+organizer:
+  name: r3kapig
+  website: null
+website: https://ctf2026.r3kapig.com/
+description: R3CTF is a capture-the-flag competition organised by r3kapig. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/329/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2273
+  url: https://ctftime.org/event/2273/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2731
+  url: https://ctftime.org/event/2731/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3149
+  url: https://ctftime.org/event/3149/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/R3CTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

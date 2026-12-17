@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: lilacctf
+name: LilacCTF
+country: CN
+organizer:
+  name: Lilac
+  website: http://www.hit.edu.cn/
+website: https://lilacctf2026.xctf.org.cn/
+description: LilacCTF is a capture-the-flag competition organised by Lilac. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1494/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3071
+  url: https://ctftime.org/event/3071/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LilacCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

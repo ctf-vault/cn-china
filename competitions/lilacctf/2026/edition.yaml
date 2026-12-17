@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: lilacctf-2026
+competition_id: lilacctf
+year: 2026
+name: LilacCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-01-24'
+  end: '2026-01-26'
+statistics:
+  participant_count: 58
+  challenge_count: null
+references:
+- title: CTFtime event 3071
+  url: https://ctftime.org/event/3071/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LilacCTF/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

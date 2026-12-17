@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: rctf
+name: RCTF
+country: CN
+organizer:
+  name: ROIS
+  website: https://www.fzu.edu.cn/
+website: https://rctf2025.xctf.org.cn/
+description: RCTF is a capture-the-flag competition organised by ROIS. The archive contains 6 edition(s), from 2018 to 2025.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/127/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 624
+  url: https://ctftime.org/event/624/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 812
+  url: https://ctftime.org/event/812/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1045
+  url: https://ctftime.org/event/1045/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1413
+  url: https://ctftime.org/event/1413/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1806
+  url: https://ctftime.org/event/1806/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2992
+  url: https://ctftime.org/event/2992/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

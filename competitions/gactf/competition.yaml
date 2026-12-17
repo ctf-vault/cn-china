@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: gactf
+name: GACTF
+country: CN
+organizer:
+  name: Polaris
+  website: null
+website: https://gactf2020.xctf.org.cn/
+description: GACTF is a capture-the-flag competition organised by Polaris. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/505/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1115
+  url: https://ctftime.org/event/1115/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GACTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: l3hctf-2025
+competition_id: l3hctf
+year: 2025
+name: L3HCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-07-12'
+  end: '2025-07-14'
+statistics:
+  participant_count: 63
+  challenge_count: null
+references:
+- title: CTFtime event 2823
+  url: https://ctftime.org/event/2823/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/L3HCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

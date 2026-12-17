@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: l3hctf
+edition_year: 2021
+division_id: null
+name: Main
+original_name: '2021'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2021-11-13'
+  end: '2021-11-15'
+statistics:
+  challenge_count: 13
+  participant_count: null
+references:
+- title: CTFtime event 1510
+  url: https://ctftime.org/event/1510/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/L3HCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

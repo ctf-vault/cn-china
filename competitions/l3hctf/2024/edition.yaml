@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: l3hctf-2024
+competition_id: l3hctf
+year: 2024
+name: L3HCTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-02-03'
+  end: '2024-02-05'
+statistics:
+  participant_count: 63
+  challenge_count: null
+references:
+- title: CTFtime event 2236
+  url: https://ctftime.org/event/2236/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/L3HCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

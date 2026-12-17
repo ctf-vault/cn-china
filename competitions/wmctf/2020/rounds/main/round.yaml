@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: wmctf
+edition_year: 2020
+division_id: null
+name: Main
+original_name: '2020'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2020-08-01'
+  end: '2020-08-03'
+statistics:
+  challenge_count: 4
+  participant_count: 49
+references:
+- title: CTFtime event 1094
+  url: https://ctftime.org/event/1094/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WMCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

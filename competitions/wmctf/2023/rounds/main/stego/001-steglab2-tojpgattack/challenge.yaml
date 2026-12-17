@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: wmctf-2023-main-stego-001
+name: StegLab2-ToJPGAttack
+slug: 001-steglab2-tojpgattack
+original_name: StegLab2-ToJPGAttack
+competition_id: wmctf
+edition_year: 2023
+division_id: null
+round_id: main
+category: stego
+original_category: steg
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/WMCTF/2023/steg/StegLab2-ToJPGAttack
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

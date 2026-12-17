@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: wmctf
+name: WMCTF
+country: CN
+organizer:
+  name: W&M
+  website: null
+website: https://wmctf.wm-team.cn/
+description: WMCTF is a capture-the-flag competition organised by W&M. The archive contains 3 edition(s), from 2020 to 2024.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/356/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1094
+  url: https://ctftime.org/event/1094/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2061
+  url: https://ctftime.org/event/2061/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2457
+  url: https://ctftime.org/event/2457/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WMCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

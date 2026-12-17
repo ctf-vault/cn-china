@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: wmctf
+edition_year: 2023
+division_id: null
+name: Main
+original_name: '2023'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2023-08-19'
+  end: '2023-08-21'
+statistics:
+  challenge_count: 19
+  participant_count: 37
+references:
+- title: CTFtime event 2061
+  url: https://ctftime.org/event/2061/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WMCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

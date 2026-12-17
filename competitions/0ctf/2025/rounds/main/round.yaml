@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: 0ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: '2025'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2025-12-20'
+  end: '2025-12-22'
+statistics:
+  challenge_count: 20
+  participant_count: 169
+references:
+- title: CTFtime event 2997
+  url: https://ctftime.org/event/2997/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

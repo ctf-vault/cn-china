@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: 0ctf-2024
+competition_id: 0ctf
+year: 2024
+name: 0CTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-12-21'
+  end: '2024-12-23'
+statistics:
+  participant_count: 219
+  challenge_count: null
+references:
+- title: CTFtime event 2448
+  url: https://ctftime.org/event/2448/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

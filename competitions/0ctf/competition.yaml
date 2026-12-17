@@ -1,0 +1,66 @@
+schema_version: '1.0'
+id: 0ctf
+name: 0CTF
+country: CN
+organizer:
+  name: 0ops
+  website: null
+website: https://ctf.0ops.sjtu.cn/
+description: 0CTF is a capture-the-flag competition organised by 0ops. The archive contains 9 edition(s), from 2017 to 2025.
+metadata:
+  established_year: 2017
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/99/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 402
+  url: https://ctftime.org/event/402/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 557
+  url: https://ctftime.org/event/557/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 558
+  url: https://ctftime.org/event/558/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 736
+  url: https://ctftime.org/event/736/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1026
+  url: https://ctftime.org/event/1026/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1356
+  url: https://ctftime.org/event/1356/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1717
+  url: https://ctftime.org/event/1717/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2073
+  url: https://ctftime.org/event/2073/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2448
+  url: https://ctftime.org/event/2448/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2997
+  url: https://ctftime.org/event/2997/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: sctf
+name: SCTF
+country: CN
+organizer:
+  name: Syclover
+  website: http://www.sycsec.com/
+website: https://adworld.xctf.org.cn/contest/assess?hash=4124a446-65a9-11ef-a39a-000c297261bb
+description: SCTF is a capture-the-flag competition organised by Syclover. The archive contains 3 edition(s), from 2020 to 2024.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/468/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1068
+  url: https://ctftime.org/event/1068/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1539
+  url: https://ctftime.org/event/1539/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2483
+  url: https://ctftime.org/event/2483/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

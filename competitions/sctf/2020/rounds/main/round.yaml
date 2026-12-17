@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: sctf
+edition_year: 2020
+division_id: null
+name: Main
+original_name: '2020'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2020-07-04'
+  end: '2020-07-06'
+statistics:
+  challenge_count: 3
+  participant_count: 40
+references:
+- title: CTFtime event 1068
+  url: https://ctftime.org/event/1068/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

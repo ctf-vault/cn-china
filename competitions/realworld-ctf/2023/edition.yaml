@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: realworld-ctf-2023
+competition_id: realworld-ctf
+year: 2023
+name: Real World 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-01-06'
+  end: '2023-01-08'
+statistics:
+  participant_count: 143
+  challenge_count: null
+references:
+- title: CTFtime event 1797
+  url: https://ctftime.org/event/1797/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RealWorld/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

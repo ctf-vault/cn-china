@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: realworld-ctf
+edition_year: 2019
+division_id: null
+name: Qualifiers
+original_name: 2019 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2019-09-14'
+  end: '2019-09-16'
+statistics:
+  challenge_count: 6
+  participant_count: 109
+references:
+- title: CTFtime event 841
+  url: https://ctftime.org/event/841/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RealWorld/2019/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: realworld-ctf
+name: Real World
+country: CN
+organizer:
+  name: Chaitin Tech
+  website: null
+website: https://realworldctf.com/
+description: Real World is a capture-the-flag competition organised by Chaitin Tech. The archive contains 5 edition(s), from 2019 to 2024.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/260/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 841
+  url: https://ctftime.org/event/841/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1198
+  url: https://ctftime.org/event/1198/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1507
+  url: https://ctftime.org/event/1507/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1797
+  url: https://ctftime.org/event/1797/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2172
+  url: https://ctftime.org/event/2172/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RealWorld
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

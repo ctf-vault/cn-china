@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: n1ctf-2023
+competition_id: n1ctf
+year: 2023
+name: N1CTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-10-21'
+  end: '2023-10-23'
+statistics:
+  participant_count: 83
+  challenge_count: null
+references:
+- title: CTFtime event 2062
+  url: https://ctftime.org/event/2062/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: n1ctf
+name: N1CTF
+country: CN
+organizer:
+  name: Nu1L
+  website: null
+website: https://ctf2025.nu1l.com/
+description: N1CTF is a capture-the-flag competition organised by Nu1L. The archive contains 8 edition(s), from 2018 to 2025.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/240/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 584
+  url: https://ctftime.org/event/584/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 768
+  url: https://ctftime.org/event/768/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1099
+  url: https://ctftime.org/event/1099/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1367
+  url: https://ctftime.org/event/1367/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1759
+  url: https://ctftime.org/event/1759/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2062
+  url: https://ctftime.org/event/2062/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2459
+  url: https://ctftime.org/event/2459/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2795
+  url: https://ctftime.org/event/2795/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

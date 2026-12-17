@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: n1ctf-2021
+competition_id: n1ctf
+year: 2021
+name: N1CTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-11-20'
+  end: '2021-11-22'
+statistics:
+  participant_count: 128
+  challenge_count: null
+references:
+- title: CTFtime event 1367
+  url: https://ctftime.org/event/1367/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

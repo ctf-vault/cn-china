@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: n1ctf-2018
+competition_id: n1ctf
+year: 2018
+name: N1CTF 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-03-10'
+  end: '2018-03-12'
+statistics:
+  participant_count: 119
+  challenge_count: null
+references:
+- title: CTFtime event 584
+  url: https://ctftime.org/event/584/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

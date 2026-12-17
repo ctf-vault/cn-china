@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: n1ctf
+edition_year: 2019
+division_id: null
+name: Main
+original_name: '2019'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2019-09-06'
+  end: '2019-09-08'
+statistics:
+  challenge_count: 1
+  participant_count: 172
+references:
+- title: CTFtime event 768
+  url: https://ctftime.org/event/768/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2019
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

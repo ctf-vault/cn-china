@@ -1081,197 +1081,197 @@
         {
           "divisions": [],
           "name": "AzureAssassinAlliance 2022",
-          "path": "competitions/azureassassinalliance/2022",
+          "path": "competitions/azure-assassin-alliance-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "azureassassinalliance-2022-main-blockchain-001",
+                  "id": "azure-assassin-alliance-ctf-2022-main-blockchain-001",
                   "name": "AAADAO",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/blockchain/001-aaadao",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/blockchain/001-aaadao",
                   "slug": "001-aaadao"
                 },
                 {
                   "category": "blockchain",
-                  "id": "azureassassinalliance-2022-main-blockchain-002",
+                  "id": "azure-assassin-alliance-ctf-2022-main-blockchain-002",
                   "name": "Weird_EVM",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/blockchain/002-weird-evm",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/blockchain/002-weird-evm",
                   "slug": "002-weird-evm"
                 },
                 {
                   "category": "blockchain",
-                  "id": "azureassassinalliance-2022-main-blockchain-003",
+                  "id": "azure-assassin-alliance-ctf-2022-main-blockchain-003",
                   "name": "bet2loss",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/blockchain/003-bet2loss",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/blockchain/003-bet2loss",
                   "slug": "003-bet2loss"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2022-main-crypto-001",
+                  "id": "azure-assassin-alliance-ctf-2022-main-crypto-001",
                   "name": "RSA_LEAK",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/crypto/001-rsa-leak",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/crypto/001-rsa-leak",
                   "slug": "001-rsa-leak"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2022-main-crypto-002",
+                  "id": "azure-assassin-alliance-ctf-2022-main-crypto-002",
                   "name": "casino",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/crypto/002-casino",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/crypto/002-casino",
                   "slug": "002-casino"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2022-main-crypto-003",
+                  "id": "azure-assassin-alliance-ctf-2022-main-crypto-003",
                   "name": "crypto_note",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/crypto/003-crypto-note",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/crypto/003-crypto-note",
                   "slug": "003-crypto-note"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2022-main-crypto-004",
+                  "id": "azure-assassin-alliance-ctf-2022-main-crypto-004",
                   "name": "impossible_RSA",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/crypto/004-impossible-rsa",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/crypto/004-impossible-rsa",
                   "slug": "004-impossible-rsa"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2022-main-crypto-005",
+                  "id": "azure-assassin-alliance-ctf-2022-main-crypto-005",
                   "name": "retros",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/crypto/005-retros",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/crypto/005-retros",
                   "slug": "005-retros"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2022-main-crypto-006",
+                  "id": "azure-assassin-alliance-ctf-2022-main-crypto-006",
                   "name": "secure_connection",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/crypto/006-secure-connection",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/crypto/006-secure-connection",
                   "slug": "006-secure-connection"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2022-main-pwn-001",
+                  "id": "azure-assassin-alliance-ctf-2022-main-pwn-001",
                   "name": "2048",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/pwn/001-2048",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/pwn/001-2048",
                   "slug": "001-2048"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2022-main-pwn-002",
+                  "id": "azure-assassin-alliance-ctf-2022-main-pwn-002",
                   "name": "EasyVM",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/pwn/002-easyvm",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/pwn/002-easyvm",
                   "slug": "002-easyvm"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2022-main-pwn-003",
+                  "id": "azure-assassin-alliance-ctf-2022-main-pwn-003",
                   "name": "Master_of_DNS",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/pwn/003-master-of-dns",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/pwn/003-master-of-dns",
                   "slug": "003-master-of-dns"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2022-main-pwn-004",
+                  "id": "azure-assassin-alliance-ctf-2022-main-pwn-004",
                   "name": "kkk",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/pwn/004-kkk",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/pwn/004-kkk",
                   "slug": "004-kkk"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2022-main-pwn-005",
+                  "id": "azure-assassin-alliance-ctf-2022-main-pwn-005",
                   "name": "mykvm",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/pwn/005-mykvm",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/pwn/005-mykvm",
                   "slug": "005-mykvm"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2022-main-pwn-006",
+                  "id": "azure-assassin-alliance-ctf-2022-main-pwn-006",
                   "name": "treepwn",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/pwn/006-treepwn",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/pwn/006-treepwn",
                   "slug": "006-treepwn"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2022-main-rev-001",
+                  "id": "azure-assassin-alliance-ctf-2022-main-rev-001",
                   "name": "ARealBug",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/rev/001-arealbug",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/rev/001-arealbug",
                   "slug": "001-arealbug"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2022-main-rev-002",
+                  "id": "azure-assassin-alliance-ctf-2022-main-rev-002",
                   "name": "Fun_Tiger",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/rev/002-fun-tiger",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/rev/002-fun-tiger",
                   "slug": "002-fun-tiger"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2022-main-rev-003",
+                  "id": "azure-assassin-alliance-ctf-2022-main-rev-003",
                   "name": "Inflated",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/rev/003-inflated",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/rev/003-inflated",
                   "slug": "003-inflated"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2022-main-rev-004",
+                  "id": "azure-assassin-alliance-ctf-2022-main-rev-004",
                   "name": "Nagi_Knows",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/rev/004-nagi-knows",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/rev/004-nagi-knows",
                   "slug": "004-nagi-knows"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2022-main-rev-005",
+                  "id": "azure-assassin-alliance-ctf-2022-main-rev-005",
                   "name": "dropper",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/rev/005-dropper",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/rev/005-dropper",
                   "slug": "005-dropper"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2022-main-rev-006",
+                  "id": "azure-assassin-alliance-ctf-2022-main-rev-006",
                   "name": "kcov",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/rev/006-kcov",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/rev/006-kcov",
                   "slug": "006-kcov"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2022-main-web-001",
+                  "id": "azure-assassin-alliance-ctf-2022-main-web-001",
                   "name": "ToLeSion",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/web/001-tolesion",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/web/001-tolesion",
                   "slug": "001-tolesion"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2022-main-web-002",
+                  "id": "azure-assassin-alliance-ctf-2022-main-web-002",
                   "name": "beWhatYouWannaBe",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/web/002-bewhatyouwannabe",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/web/002-bewhatyouwannabe",
                   "slug": "002-bewhatyouwannabe"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2022-main-web-003",
+                  "id": "azure-assassin-alliance-ctf-2022-main-web-003",
                   "name": "gogogo",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/web/003-gogogo",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/web/003-gogogo",
                   "slug": "003-gogogo"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2022-main-web-004",
+                  "id": "azure-assassin-alliance-ctf-2022-main-web-004",
                   "name": "myclient",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/web/004-myclient",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/web/004-myclient",
                   "slug": "004-myclient"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2022-main-web-005",
+                  "id": "azure-assassin-alliance-ctf-2022-main-web-005",
                   "name": "poor_ui",
-                  "path": "competitions/azureassassinalliance/2022/rounds/main/web/005-poor-ui",
+                  "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main/web/005-poor-ui",
                   "slug": "005-poor-ui"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/azureassassinalliance/2022/rounds/main"
+              "path": "competitions/azure-assassin-alliance-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
@@ -1279,205 +1279,205 @@
         {
           "divisions": [],
           "name": "AzureAssassinAlliance 2023",
-          "path": "competitions/azureassassinalliance/2023",
+          "path": "competitions/azure-assassin-alliance-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2023-main-crypto-001",
+                  "id": "azure-assassin-alliance-ctf-2023-main-crypto-001",
                   "name": "CRCRC",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/crypto/001-crcrc",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/crypto/001-crcrc",
                   "slug": "001-crcrc"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2023-main-crypto-002",
+                  "id": "azure-assassin-alliance-ctf-2023-main-crypto-002",
                   "name": "EasyRSA",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/crypto/002-easyrsa",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/crypto/002-easyrsa",
                   "slug": "002-easyrsa"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2023-main-crypto-003",
+                  "id": "azure-assassin-alliance-ctf-2023-main-crypto-003",
                   "name": "MDH",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/crypto/003-mdh",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/crypto/003-mdh",
                   "slug": "003-mdh"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2023-main-crypto-004",
+                  "id": "azure-assassin-alliance-ctf-2023-main-crypto-004",
                   "name": "MidRSA",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/crypto/004-midrsa",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/crypto/004-midrsa",
                   "slug": "004-midrsa"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2023-main-crypto-005",
+                  "id": "azure-assassin-alliance-ctf-2023-main-crypto-005",
                   "name": "claw_crane",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/crypto/005-claw-crane",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/crypto/005-claw-crane",
                   "slug": "005-claw-crane"
                 },
                 {
                   "category": "crypto",
-                  "id": "azureassassinalliance-2023-main-crypto-006",
+                  "id": "azure-assassin-alliance-ctf-2023-main-crypto-006",
                   "name": "mt_speed_run",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/crypto/006-mt-speed-run",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/crypto/006-mt-speed-run",
                   "slug": "006-mt-speed-run"
                 },
                 {
                   "category": "misc",
-                  "id": "azureassassinalliance-2023-main-misc-001",
+                  "id": "azure-assassin-alliance-ctf-2023-main-misc-001",
                   "name": "AMOP_1",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/misc/001-amop-1",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/misc/001-amop-1",
                   "slug": "001-amop-1"
                 },
                 {
                   "category": "misc",
-                  "id": "azureassassinalliance-2023-main-misc-002",
+                  "id": "azure-assassin-alliance-ctf-2023-main-misc-002",
                   "name": "AMOP_2",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/misc/002-amop-2",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/misc/002-amop-2",
                   "slug": "002-amop-2"
                 },
                 {
                   "category": "misc",
-                  "id": "azureassassinalliance-2023-main-misc-003",
+                  "id": "azure-assassin-alliance-ctf-2023-main-misc-003",
                   "name": "AVR_the_Veritable_Rapier_1",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/misc/003-avr-the-veritable-rapier-1",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/misc/003-avr-the-veritable-rapier-1",
                   "slug": "003-avr-the-veritable-rapier-1"
                 },
                 {
                   "category": "misc",
-                  "id": "azureassassinalliance-2023-main-misc-004",
+                  "id": "azure-assassin-alliance-ctf-2023-main-misc-004",
                   "name": "MAnaGerfAker",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/misc/004-managerfaker",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/misc/004-managerfaker",
                   "slug": "004-managerfaker"
                 },
                 {
                   "category": "misc",
-                  "id": "azureassassinalliance-2023-main-misc-005",
+                  "id": "azure-assassin-alliance-ctf-2023-main-misc-005",
                   "name": "SLM",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/misc/005-slm",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/misc/005-slm",
                   "slug": "005-slm"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2023-main-pwn-001",
+                  "id": "azure-assassin-alliance-ctf-2023-main-pwn-001",
                   "name": "EasyVirtio",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/pwn/001-easyvirtio",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/pwn/001-easyvirtio",
                   "slug": "001-easyvirtio"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2023-main-pwn-002",
+                  "id": "azure-assassin-alliance-ctf-2023-main-pwn-002",
                   "name": "Young_Man_esCApe",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/pwn/002-young-man-escape",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/pwn/002-young-man-escape",
                   "slug": "002-young-man-escape"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2023-main-pwn-003",
+                  "id": "azure-assassin-alliance-ctf-2023-main-pwn-003",
                   "name": "easy_netlink",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/pwn/003-easy-netlink",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/pwn/003-easy-netlink",
                   "slug": "003-easy-netlink"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2023-main-pwn-004",
+                  "id": "azure-assassin-alliance-ctf-2023-main-pwn-004",
                   "name": "master_of_orw",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/pwn/004-master-of-orw",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/pwn/004-master-of-orw",
                   "slug": "004-master-of-orw"
                 },
                 {
                   "category": "pwn",
-                  "id": "azureassassinalliance-2023-main-pwn-005",
+                  "id": "azure-assassin-alliance-ctf-2023-main-pwn-005",
                   "name": "qemu_playground_2",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/pwn/005-qemu-playground-2",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/pwn/005-qemu-playground-2",
                   "slug": "005-qemu-playground-2"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2023-main-rev-001",
+                  "id": "azure-assassin-alliance-ctf-2023-main-rev-001",
                   "name": "Obfuse",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/rev/001-obfuse",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/rev/001-obfuse",
                   "slug": "001-obfuse"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2023-main-rev-002",
+                  "id": "azure-assassin-alliance-ctf-2023-main-rev-002",
                   "name": "Tree",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/rev/002-tree",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/rev/002-tree",
                   "slug": "002-tree"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2023-main-rev-003",
+                  "id": "azure-assassin-alliance-ctf-2023-main-rev-003",
                   "name": "Wrappers",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/rev/003-wrappers",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/rev/003-wrappers",
                   "slug": "003-wrappers"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2023-main-rev-004",
+                  "id": "azure-assassin-alliance-ctf-2023-main-rev-004",
                   "name": "bad_flash",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/rev/004-bad-flash",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/rev/004-bad-flash",
                   "slug": "004-bad-flash"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2023-main-rev-005",
+                  "id": "azure-assassin-alliance-ctf-2023-main-rev-005",
                   "name": "native_app",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/rev/005-native-app",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/rev/005-native-app",
                   "slug": "005-native-app"
                 },
                 {
                   "category": "rev",
-                  "id": "azureassassinalliance-2023-main-rev-006",
+                  "id": "azure-assassin-alliance-ctf-2023-main-rev-006",
                   "name": "qemu_playground_1",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/rev/006-qemu-playground-1",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/rev/006-qemu-playground-1",
                   "slug": "006-qemu-playground-1"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2023-main-web-001",
+                  "id": "azure-assassin-alliance-ctf-2023-main-web-001",
                   "name": "Ave_Mujicas_Masquerade",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/web/001-ave-mujicas-masquerade",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/web/001-ave-mujicas-masquerade",
                   "slug": "001-ave-mujicas-masquerade"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2023-main-web-002",
+                  "id": "azure-assassin-alliance-ctf-2023-main-web-002",
                   "name": "MyGOs_Live",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/web/002-mygos-live",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/web/002-mygos-live",
                   "slug": "002-mygos-live"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2023-main-web-003",
+                  "id": "azure-assassin-alliance-ctf-2023-main-web-003",
                   "name": "easy_latex",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/web/003-easy-latex",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/web/003-easy-latex",
                   "slug": "003-easy-latex"
                 },
                 {
                   "category": "web",
-                  "id": "azureassassinalliance-2023-main-web-004",
+                  "id": "azure-assassin-alliance-ctf-2023-main-web-004",
                   "name": "story",
-                  "path": "competitions/azureassassinalliance/2023/rounds/main/web/004-story",
+                  "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main/web/004-story",
                   "slug": "004-story"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/azureassassinalliance/2023/rounds/main"
+              "path": "competitions/azure-assassin-alliance-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
         }
       ],
-      "id": "azureassassinalliance",
+      "id": "azure-assassin-alliance-ctf",
       "name": "AzureAssassinAlliance",
-      "path": "competitions/azureassassinalliance"
+      "path": "competitions/azure-assassin-alliance-ctf"
     },
     {
       "editions": [
@@ -1549,127 +1549,127 @@
         {
           "divisions": [],
           "name": "Cryptoverse 2022",
-          "path": "competitions/cryptoverse/2022",
+          "path": "competitions/cryptoverse-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2022-main-crypto-001",
+                  "id": "cryptoverse-ctf-2022-main-crypto-001",
                   "name": "1337",
-                  "path": "competitions/cryptoverse/2022/rounds/main/crypto/001-1337",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/crypto/001-1337",
                   "slug": "001-1337"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2022-main-crypto-002",
+                  "id": "cryptoverse-ctf-2022-main-crypto-002",
                   "name": "ATaleOfTwoSystems",
-                  "path": "competitions/cryptoverse/2022/rounds/main/crypto/002-ataleoftwosystems",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/crypto/002-ataleoftwosystems",
                   "slug": "002-ataleoftwosystems"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2022-main-crypto-003",
+                  "id": "cryptoverse-ctf-2022-main-crypto-003",
                   "name": "BigRabin",
-                  "path": "competitions/cryptoverse/2022/rounds/main/crypto/003-bigrabin",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/crypto/003-bigrabin",
                   "slug": "003-bigrabin"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2022-main-crypto-004",
+                  "id": "cryptoverse-ctf-2022-main-crypto-004",
                   "name": "CyberMania",
-                  "path": "competitions/cryptoverse/2022/rounds/main/crypto/004-cybermania",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/crypto/004-cybermania",
                   "slug": "004-cybermania"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2022-main-crypto-005",
+                  "id": "cryptoverse-ctf-2022-main-crypto-005",
                   "name": "RSA1",
-                  "path": "competitions/cryptoverse/2022/rounds/main/crypto/005-rsa1",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/crypto/005-rsa1",
                   "slug": "005-rsa1"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2022-main-crypto-006",
+                  "id": "cryptoverse-ctf-2022-main-crypto-006",
                   "name": "RSA2",
-                  "path": "competitions/cryptoverse/2022/rounds/main/crypto/006-rsa2",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/crypto/006-rsa2",
                   "slug": "006-rsa2"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2022-main-crypto-007",
+                  "id": "cryptoverse-ctf-2022-main-crypto-007",
                   "name": "RSA3",
-                  "path": "competitions/cryptoverse/2022/rounds/main/crypto/007-rsa3",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/crypto/007-rsa3",
                   "slug": "007-rsa3"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2022-main-crypto-008",
+                  "id": "cryptoverse-ctf-2022-main-crypto-008",
                   "name": "Weird_dlog",
-                  "path": "competitions/cryptoverse/2022/rounds/main/crypto/008-weird-dlog",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/crypto/008-weird-dlog",
                   "slug": "008-weird-dlog"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2022-main-rev-001",
+                  "id": "cryptoverse-ctf-2022-main-rev-001",
                   "name": "BabyCUDA",
-                  "path": "competitions/cryptoverse/2022/rounds/main/rev/001-babycuda",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/rev/001-babycuda",
                   "slug": "001-babycuda"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2022-main-rev-002",
+                  "id": "cryptoverse-ctf-2022-main-rev-002",
                   "name": "BabyReverse",
-                  "path": "competitions/cryptoverse/2022/rounds/main/rev/002-babyreverse",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/rev/002-babyreverse",
                   "slug": "002-babyreverse"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2022-main-rev-003",
+                  "id": "cryptoverse-ctf-2022-main-rev-003",
                   "name": "BasicTransforms",
-                  "path": "competitions/cryptoverse/2022/rounds/main/rev/003-basictransforms",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/rev/003-basictransforms",
                   "slug": "003-basictransforms"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2022-main-rev-004",
+                  "id": "cryptoverse-ctf-2022-main-rev-004",
                   "name": "BoostGame",
-                  "path": "competitions/cryptoverse/2022/rounds/main/rev/004-boostgame",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/rev/004-boostgame",
                   "slug": "004-boostgame"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2022-main-rev-005",
+                  "id": "cryptoverse-ctf-2022-main-rev-005",
                   "name": "Cheney-on-the-MTA",
-                  "path": "competitions/cryptoverse/2022/rounds/main/rev/005-cheney-on-the-mta",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/rev/005-cheney-on-the-mta",
                   "slug": "005-cheney-on-the-mta"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2022-main-rev-006",
+                  "id": "cryptoverse-ctf-2022-main-rev-006",
                   "name": "French",
-                  "path": "competitions/cryptoverse/2022/rounds/main/rev/006-french",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/rev/006-french",
                   "slug": "006-french"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2022-main-rev-007",
+                  "id": "cryptoverse-ctf-2022-main-rev-007",
                   "name": "SuperGuesser",
-                  "path": "competitions/cryptoverse/2022/rounds/main/rev/007-superguesser",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/rev/007-superguesser",
                   "slug": "007-superguesser"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2022-main-rev-008",
+                  "id": "cryptoverse-ctf-2022-main-rev-008",
                   "name": "WorldCupPredictions",
-                  "path": "competitions/cryptoverse/2022/rounds/main/rev/008-worldcuppredictions",
+                  "path": "competitions/cryptoverse-ctf/2022/rounds/main/rev/008-worldcuppredictions",
                   "slug": "008-worldcuppredictions"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/cryptoverse/2022/rounds/main"
+              "path": "competitions/cryptoverse-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
@@ -1677,142 +1677,142 @@
         {
           "divisions": [],
           "name": "Cryptoverse 2023",
-          "path": "competitions/cryptoverse/2023",
+          "path": "competitions/cryptoverse-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-001",
+                  "id": "cryptoverse-ctf-2023-main-crypto-001",
                   "name": "Baby_AES",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/001-baby-aes",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/001-baby-aes",
                   "slug": "001-baby-aes"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-002",
+                  "id": "cryptoverse-ctf-2023-main-crypto-002",
                   "name": "Fractional_Flag",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/002-fractional-flag",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/002-fractional-flag",
                   "slug": "002-fractional-flag"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-003",
+                  "id": "cryptoverse-ctf-2023-main-crypto-003",
                   "name": "Knapsack_vs_Backpack",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/003-knapsack-vs-backpack",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/003-knapsack-vs-backpack",
                   "slug": "003-knapsack-vs-backpack"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-004",
+                  "id": "cryptoverse-ctf-2023-main-crypto-004",
                   "name": "LFSR_Explorer",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/004-lfsr-explorer",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/004-lfsr-explorer",
                   "slug": "004-lfsr-explorer"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-005",
+                  "id": "cryptoverse-ctf-2023-main-crypto-005",
                   "name": "PicoChip_1",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/005-picochip-1",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/005-picochip-1",
                   "slug": "005-picochip-1"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-006",
+                  "id": "cryptoverse-ctf-2023-main-crypto-006",
                   "name": "PicoChip_2",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/006-picochip-2",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/006-picochip-2",
                   "slug": "006-picochip-2"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-007",
+                  "id": "cryptoverse-ctf-2023-main-crypto-007",
                   "name": "Warmup_1",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/007-warmup-1",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/007-warmup-1",
                   "slug": "007-warmup-1"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-008",
+                  "id": "cryptoverse-ctf-2023-main-crypto-008",
                   "name": "Warmup_2",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/008-warmup-2",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/008-warmup-2",
                   "slug": "008-warmup-2"
                 },
                 {
                   "category": "crypto",
-                  "id": "cryptoverse-2023-main-crypto-009",
+                  "id": "cryptoverse-ctf-2023-main-crypto-009",
                   "name": "Warmup_3",
-                  "path": "competitions/cryptoverse/2023/rounds/main/crypto/009-warmup-3",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/crypto/009-warmup-3",
                   "slug": "009-warmup-3"
                 },
                 {
                   "category": "pwn",
-                  "id": "cryptoverse-2023-main-pwn-001",
+                  "id": "cryptoverse-ctf-2023-main-pwn-001",
                   "name": "Acceptance",
-                  "path": "competitions/cryptoverse/2023/rounds/main/pwn/001-acceptance",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/pwn/001-acceptance",
                   "slug": "001-acceptance"
                 },
                 {
                   "category": "pwn",
-                  "id": "cryptoverse-2023-main-pwn-002",
+                  "id": "cryptoverse-ctf-2023-main-pwn-002",
                   "name": "ret2school",
-                  "path": "competitions/cryptoverse/2023/rounds/main/pwn/002-ret2school",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/pwn/002-ret2school",
                   "slug": "002-ret2school"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2023-main-rev-001",
+                  "id": "cryptoverse-ctf-2023-main-rev-001",
                   "name": "Java_Not_Interesting",
-                  "path": "competitions/cryptoverse/2023/rounds/main/rev/001-java-not-interesting",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/rev/001-java-not-interesting",
                   "slug": "001-java-not-interesting"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2023-main-rev-002",
+                  "id": "cryptoverse-ctf-2023-main-rev-002",
                   "name": "Mac_and_Cheese",
-                  "path": "competitions/cryptoverse/2023/rounds/main/rev/002-mac-and-cheese",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/rev/002-mac-and-cheese",
                   "slug": "002-mac-and-cheese"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2023-main-rev-003",
+                  "id": "cryptoverse-ctf-2023-main-rev-003",
                   "name": "Micro_Assembly",
-                  "path": "competitions/cryptoverse/2023/rounds/main/rev/003-micro-assembly",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/rev/003-micro-assembly",
                   "slug": "003-micro-assembly"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2023-main-rev-004",
+                  "id": "cryptoverse-ctf-2023-main-rev-004",
                   "name": "Simple_Checkin",
-                  "path": "competitions/cryptoverse/2023/rounds/main/rev/004-simple-checkin",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/rev/004-simple-checkin",
                   "slug": "004-simple-checkin"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2023-main-rev-005",
+                  "id": "cryptoverse-ctf-2023-main-rev-005",
                   "name": "Solid_Reverse",
-                  "path": "competitions/cryptoverse/2023/rounds/main/rev/005-solid-reverse",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/rev/005-solid-reverse",
                   "slug": "005-solid-reverse"
                 },
                 {
                   "category": "rev",
-                  "id": "cryptoverse-2023-main-rev-006",
+                  "id": "cryptoverse-ctf-2023-main-rev-006",
                   "name": "Standard_VM",
-                  "path": "competitions/cryptoverse/2023/rounds/main/rev/006-standard-vm",
+                  "path": "competitions/cryptoverse-ctf/2023/rounds/main/rev/006-standard-vm",
                   "slug": "006-standard-vm"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/cryptoverse/2023/rounds/main"
+              "path": "competitions/cryptoverse-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
         }
       ],
-      "id": "cryptoverse",
+      "id": "cryptoverse-ctf",
       "name": "Cryptoverse",
-      "path": "competitions/cryptoverse"
+      "path": "competitions/cryptoverse-ctf"
     },
     {
       "editions": [
@@ -5790,57 +5790,57 @@
         {
           "divisions": [],
           "name": "Real World 2019",
-          "path": "competitions/realworld/2019",
+          "path": "competitions/realworld-ctf/2019",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2019-qualification-uncategorized-001",
+                  "id": "realworld-ctf-2019-qualification-uncategorized-001",
                   "name": "Across_the_Great_Wall",
-                  "path": "competitions/realworld/2019/rounds/qualification/uncategorized/001-across-the-great-wall",
+                  "path": "competitions/realworld-ctf/2019/rounds/qualification/uncategorized/001-across-the-great-wall",
                   "slug": "001-across-the-great-wall"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2019-qualification-uncategorized-002",
+                  "id": "realworld-ctf-2019-qualification-uncategorized-002",
                   "name": "Appetizer",
-                  "path": "competitions/realworld/2019/rounds/qualification/uncategorized/002-appetizer",
+                  "path": "competitions/realworld-ctf/2019/rounds/qualification/uncategorized/002-appetizer",
                   "slug": "002-appetizer"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2019-qualification-uncategorized-003",
+                  "id": "realworld-ctf-2019-qualification-uncategorized-003",
                   "name": "Dezhou_Instrumentz",
-                  "path": "competitions/realworld/2019/rounds/qualification/uncategorized/003-dezhou-instrumentz",
+                  "path": "competitions/realworld-ctf/2019/rounds/qualification/uncategorized/003-dezhou-instrumentz",
                   "slug": "003-dezhou-instrumentz"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2019-qualification-uncategorized-004",
+                  "id": "realworld-ctf-2019-qualification-uncategorized-004",
                   "name": "Master_of_PHP",
-                  "path": "competitions/realworld/2019/rounds/qualification/uncategorized/004-master-of-php",
+                  "path": "competitions/realworld-ctf/2019/rounds/qualification/uncategorized/004-master-of-php",
                   "slug": "004-master-of-php"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2019-qualification-uncategorized-005",
+                  "id": "realworld-ctf-2019-qualification-uncategorized-005",
                   "name": "anti-antivirus",
-                  "path": "competitions/realworld/2019/rounds/qualification/uncategorized/005-anti-antivirus",
+                  "path": "competitions/realworld-ctf/2019/rounds/qualification/uncategorized/005-anti-antivirus",
                   "slug": "005-anti-antivirus"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2019-qualification-uncategorized-006",
+                  "id": "realworld-ctf-2019-qualification-uncategorized-006",
                   "name": "faX_senDeR",
-                  "path": "competitions/realworld/2019/rounds/qualification/uncategorized/006-fax-sender",
+                  "path": "competitions/realworld-ctf/2019/rounds/qualification/uncategorized/006-fax-sender",
                   "slug": "006-fax-sender"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/realworld/2019/rounds/qualification"
+              "path": "competitions/realworld-ctf/2019/rounds/qualification"
             }
           ],
           "year": 2019
@@ -5848,43 +5848,43 @@
         {
           "divisions": [],
           "name": "Real World 2021",
-          "path": "competitions/realworld/2021",
+          "path": "competitions/realworld-ctf/2021",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2021-main-uncategorized-001",
+                  "id": "realworld-ctf-2021-main-uncategorized-001",
                   "name": "EasyWorks",
-                  "path": "competitions/realworld/2021/rounds/main/uncategorized/001-easyworks",
+                  "path": "competitions/realworld-ctf/2021/rounds/main/uncategorized/001-easyworks",
                   "slug": "001-easyworks"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2021-main-uncategorized-002",
+                  "id": "realworld-ctf-2021-main-uncategorized-002",
                   "name": "Easy_Escape",
-                  "path": "competitions/realworld/2021/rounds/main/uncategorized/002-easy-escape",
+                  "path": "competitions/realworld-ctf/2021/rounds/main/uncategorized/002-easy-escape",
                   "slug": "002-easy-escape"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2021-main-uncategorized-003",
+                  "id": "realworld-ctf-2021-main-uncategorized-003",
                   "name": "JunkAV",
-                  "path": "competitions/realworld/2021/rounds/main/uncategorized/003-junkav",
+                  "path": "competitions/realworld-ctf/2021/rounds/main/uncategorized/003-junkav",
                   "slug": "003-junkav"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "realworld-2021-main-uncategorized-004",
+                  "id": "realworld-ctf-2021-main-uncategorized-004",
                   "name": "MoP2021",
-                  "path": "competitions/realworld/2021/rounds/main/uncategorized/004-mop2021",
+                  "path": "competitions/realworld-ctf/2021/rounds/main/uncategorized/004-mop2021",
                   "slug": "004-mop2021"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/realworld/2021/rounds/main"
+              "path": "competitions/realworld-ctf/2021/rounds/main"
             }
           ],
           "year": 2021
@@ -5892,99 +5892,99 @@
         {
           "divisions": [],
           "name": "Real World 2022",
-          "path": "competitions/realworld/2022",
+          "path": "competitions/realworld-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-001",
+                  "id": "realworld-ctf-2022-main-pwn-001",
                   "name": "API6",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/001-api6",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/001-api6",
                   "slug": "001-api6"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-002",
+                  "id": "realworld-ctf-2022-main-pwn-002",
                   "name": "QLaaS",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/002-qlaas",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/002-qlaas",
                   "slug": "002-qlaas"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-003",
+                  "id": "realworld-ctf-2022-main-pwn-003",
                   "name": "TheRiseOfSky",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/003-theriseofsky",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/003-theriseofsky",
                   "slug": "003-theriseofsky"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-004",
+                  "id": "realworld-ctf-2022-main-pwn-004",
                   "name": "UnstrustZone",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/004-unstrustzone",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/004-unstrustzone",
                   "slug": "004-unstrustzone"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-005",
+                  "id": "realworld-ctf-2022-main-pwn-005",
                   "name": "WhoMovedMyBlock",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/005-whomovedmyblock",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/005-whomovedmyblock",
                   "slug": "005-whomovedmyblock"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-006",
+                  "id": "realworld-ctf-2022-main-pwn-006",
                   "name": "flag",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/006-flag",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/006-flag",
                   "slug": "006-flag"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-007",
+                  "id": "realworld-ctf-2022-main-pwn-007",
                   "name": "hso-groupie",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/007-hso-groupie",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/007-hso-groupie",
                   "slug": "007-hso-groupie"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-008",
+                  "id": "realworld-ctf-2022-main-pwn-008",
                   "name": "secured-java",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/008-secured-java",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/008-secured-java",
                   "slug": "008-secured-java"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2022-main-pwn-009",
+                  "id": "realworld-ctf-2022-main-pwn-009",
                   "name": "svme",
-                  "path": "competitions/realworld/2022/rounds/main/pwn/009-svme",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/pwn/009-svme",
                   "slug": "009-svme"
                 },
                 {
                   "category": "rev",
-                  "id": "realworld-2022-main-rev-001",
+                  "id": "realworld-ctf-2022-main-rev-001",
                   "name": "Trust_or_not",
-                  "path": "competitions/realworld/2022/rounds/main/rev/001-trust-or-not",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/rev/001-trust-or-not",
                   "slug": "001-trust-or-not"
                 },
                 {
                   "category": "web",
-                  "id": "realworld-2022-main-web-001",
+                  "id": "realworld-ctf-2022-main-web-001",
                   "name": "DesperateCat",
-                  "path": "competitions/realworld/2022/rounds/main/web/001-desperatecat",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/web/001-desperatecat",
                   "slug": "001-desperatecat"
                 },
                 {
                   "category": "web",
-                  "id": "realworld-2022-main-web-002",
+                  "id": "realworld-ctf-2022-main-web-002",
                   "name": "hack_into_skynet",
-                  "path": "competitions/realworld/2022/rounds/main/web/002-hack-into-skynet",
+                  "path": "competitions/realworld-ctf/2022/rounds/main/web/002-hack-into-skynet",
                   "slug": "002-hack-into-skynet"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/realworld/2022/rounds/main"
+              "path": "competitions/realworld-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
@@ -5992,113 +5992,113 @@
         {
           "divisions": [],
           "name": "Real World 2023",
-          "path": "competitions/realworld/2023",
+          "path": "competitions/realworld-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "realworld-2023-main-blockchain-001",
+                  "id": "realworld-ctf-2023-main-blockchain-001",
                   "name": "realwrap",
-                  "path": "competitions/realworld/2023/rounds/main/blockchain/001-realwrap",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/blockchain/001-realwrap",
                   "slug": "001-realwrap"
                 },
                 {
                   "category": "crypto",
-                  "id": "realworld-2023-main-crypto-001",
+                  "id": "realworld-ctf-2023-main-crypto-001",
                   "name": "OKPROOF",
-                  "path": "competitions/realworld/2023/rounds/main/crypto/001-okproof",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/crypto/001-okproof",
                   "slug": "001-okproof"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2023-main-pwn-001",
+                  "id": "realworld-ctf-2023-main-pwn-001",
                   "name": "Hardened_Redis",
-                  "path": "competitions/realworld/2023/rounds/main/pwn/001-hardened-redis",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/pwn/001-hardened-redis",
                   "slug": "001-hardened-redis"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2023-main-pwn-002",
+                  "id": "realworld-ctf-2023-main-pwn-002",
                   "name": "NonHeavyFTP",
-                  "path": "competitions/realworld/2023/rounds/main/pwn/002-nonheavyftp",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/pwn/002-nonheavyftp",
                   "slug": "002-nonheavyftp"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2023-main-pwn-003",
+                  "id": "realworld-ctf-2023-main-pwn-003",
                   "name": "Printer2",
-                  "path": "competitions/realworld/2023/rounds/main/pwn/003-printer2",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/pwn/003-printer2",
                   "slug": "003-printer2"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2023-main-pwn-004",
+                  "id": "realworld-ctf-2023-main-pwn-004",
                   "name": "ShellFind",
-                  "path": "competitions/realworld/2023/rounds/main/pwn/004-shellfind",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/pwn/004-shellfind",
                   "slug": "004-shellfind"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2023-main-pwn-005",
+                  "id": "realworld-ctf-2023-main-pwn-005",
                   "name": "TeeWars",
-                  "path": "competitions/realworld/2023/rounds/main/pwn/005-teewars",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/pwn/005-teewars",
                   "slug": "005-teewars"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2023-main-pwn-006",
+                  "id": "realworld-ctf-2023-main-pwn-006",
                   "name": "druids_selection",
-                  "path": "competitions/realworld/2023/rounds/main/pwn/006-druids-selection",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/pwn/006-druids-selection",
                   "slug": "006-druids-selection"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2023-main-pwn-007",
+                  "id": "realworld-ctf-2023-main-pwn-007",
                   "name": "happyCard",
-                  "path": "competitions/realworld/2023/rounds/main/pwn/007-happycard",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/pwn/007-happycard",
                   "slug": "007-happycard"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2023-main-pwn-008",
+                  "id": "realworld-ctf-2023-main-pwn-008",
                   "name": "paddle",
-                  "path": "competitions/realworld/2023/rounds/main/pwn/008-paddle",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/pwn/008-paddle",
                   "slug": "008-paddle"
                 },
                 {
                   "category": "rev",
-                  "id": "realworld-2023-main-rev-001",
+                  "id": "realworld-ctf-2023-main-rev-001",
                   "name": "Ferris_proxy",
-                  "path": "competitions/realworld/2023/rounds/main/rev/001-ferris-proxy",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/rev/001-ferris-proxy",
                   "slug": "001-ferris-proxy"
                 },
                 {
                   "category": "web",
-                  "id": "realworld-2023-main-web-001",
+                  "id": "realworld-ctf-2023-main-web-001",
                   "name": "ASTLIBRA",
-                  "path": "competitions/realworld/2023/rounds/main/web/001-astlibra",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/web/001-astlibra",
                   "slug": "001-astlibra"
                 },
                 {
                   "category": "web",
-                  "id": "realworld-2023-main-web-002",
+                  "id": "realworld-ctf-2023-main-web-002",
                   "name": "chatuwu",
-                  "path": "competitions/realworld/2023/rounds/main/web/002-chatuwu",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/web/002-chatuwu",
                   "slug": "002-chatuwu"
                 },
                 {
                   "category": "web",
-                  "id": "realworld-2023-main-web-003",
+                  "id": "realworld-ctf-2023-main-web-003",
                   "name": "the_cult_of_8bit",
-                  "path": "competitions/realworld/2023/rounds/main/web/003-the-cult-of-8bit",
+                  "path": "competitions/realworld-ctf/2023/rounds/main/web/003-the-cult-of-8bit",
                   "slug": "003-the-cult-of-8bit"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/realworld/2023/rounds/main"
+              "path": "competitions/realworld-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
@@ -6106,135 +6106,135 @@
         {
           "divisions": [],
           "name": "Real World 2024",
-          "path": "competitions/realworld/2024",
+          "path": "competitions/realworld-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "realworld-2024-main-blockchain-001",
+                  "id": "realworld-ctf-2024-main-blockchain-001",
                   "name": "SafeBridge",
-                  "path": "competitions/realworld/2024/rounds/main/blockchain/001-safebridge",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/blockchain/001-safebridge",
                   "slug": "001-safebridge"
                 },
                 {
                   "category": "crypto",
-                  "id": "realworld-2024-main-crypto-001",
+                  "id": "realworld-ctf-2024-main-crypto-001",
                   "name": "The_truth_of_Plain",
-                  "path": "competitions/realworld/2024/rounds/main/crypto/001-the-truth-of-plain",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/crypto/001-the-truth-of-plain",
                   "slug": "001-the-truth-of-plain"
                 },
                 {
                   "category": "forensics",
-                  "id": "realworld-2024-main-forensics-001",
+                  "id": "realworld-ctf-2024-main-forensics-001",
                   "name": "Grandmas_Laptop",
-                  "path": "competitions/realworld/2024/rounds/main/forensics/001-grandmas-laptop",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/forensics/001-grandmas-laptop",
                   "slug": "001-grandmas-laptop"
                 },
                 {
                   "category": "misc",
-                  "id": "realworld-2024-main-misc-001",
+                  "id": "realworld-ctf-2024-main-misc-001",
                   "name": "LLM_sanitizer",
-                  "path": "competitions/realworld/2024/rounds/main/misc/001-llm-sanitizer",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/misc/001-llm-sanitizer",
                   "slug": "001-llm-sanitizer"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-001",
+                  "id": "realworld-ctf-2024-main-pwn-001",
                   "name": "Corrupted_GI",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/001-corrupted-gi",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/001-corrupted-gi",
                   "slug": "001-corrupted-gi"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-002",
+                  "id": "realworld-ctf-2024-main-pwn-002",
                   "name": "Lets_party_in_the_house",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/002-lets-party-in-the-house",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/002-lets-party-in-the-house",
                   "slug": "002-lets-party-in-the-house"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-003",
+                  "id": "realworld-ctf-2024-main-pwn-003",
                   "name": "Nightmail",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/003-nightmail",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/003-nightmail",
                   "slug": "003-nightmail"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-004",
+                  "id": "realworld-ctf-2024-main-pwn-004",
                   "name": "PyGhost",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/004-pyghost",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/004-pyghost",
                   "slug": "004-pyghost"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-005",
+                  "id": "realworld-ctf-2024-main-pwn-005",
                   "name": "RIPTC",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/005-riptc",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/005-riptc",
                   "slug": "005-riptc"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-006",
+                  "id": "realworld-ctf-2024-main-pwn-006",
                   "name": "Router4",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/006-router4",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/006-router4",
                   "slug": "006-router4"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-007",
+                  "id": "realworld-ctf-2024-main-pwn-007",
                   "name": "T_Box",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/007-t-box",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/007-t-box",
                   "slug": "007-t-box"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-008",
+                  "id": "realworld-ctf-2024-main-pwn-008",
                   "name": "YouKnowHowToFuzz",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/008-youknowhowtofuzz",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/008-youknowhowtofuzz",
                   "slug": "008-youknowhowtofuzz"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-009",
+                  "id": "realworld-ctf-2024-main-pwn-009",
                   "name": "hoshmonster",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/009-hoshmonster",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/009-hoshmonster",
                   "slug": "009-hoshmonster"
                 },
                 {
                   "category": "pwn",
-                  "id": "realworld-2024-main-pwn-010",
+                  "id": "realworld-ctf-2024-main-pwn-010",
                   "name": "pgsum",
-                  "path": "competitions/realworld/2024/rounds/main/pwn/010-pgsum",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/pwn/010-pgsum",
                   "slug": "010-pgsum"
                 },
                 {
                   "category": "web",
-                  "id": "realworld-2024-main-web-001",
+                  "id": "realworld-ctf-2024-main-web-001",
                   "name": "ChatterBox",
-                  "path": "competitions/realworld/2024/rounds/main/web/001-chatterbox",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/web/001-chatterbox",
                   "slug": "001-chatterbox"
                 },
                 {
                   "category": "web",
-                  "id": "realworld-2024-main-web-002",
+                  "id": "realworld-ctf-2024-main-web-002",
                   "name": "Protected_by_Java_SE",
-                  "path": "competitions/realworld/2024/rounds/main/web/002-protected-by-java-se",
+                  "path": "competitions/realworld-ctf/2024/rounds/main/web/002-protected-by-java-se",
                   "slug": "002-protected-by-java-se"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/realworld/2024/rounds/main"
+              "path": "competitions/realworld-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
         }
       ],
-      "id": "realworld",
+      "id": "realworld-ctf",
       "name": "Real World",
-      "path": "competitions/realworld"
+      "path": "competitions/realworld-ctf"
     },
     {
       "editions": [

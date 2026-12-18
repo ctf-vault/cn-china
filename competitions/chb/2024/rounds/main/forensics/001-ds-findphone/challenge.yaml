@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: chb-2024-main-forensics-001
+name: ds-findphone
+slug: 001-ds-findphone
+original_name: ds-findphone
+competition_id: chb
+edition_year: 2024
+division_id: null
+round_id: main
+category: forensics
+original_category: ds
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-chb
+  commit: cdaf03cd56d7cbefe92575cfe38f0e70c5fd5d3f
+  original_path: attachments/ds/ds-findphone的附件.zip
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

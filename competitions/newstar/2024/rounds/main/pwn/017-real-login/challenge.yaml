@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: newstar-2024-main-pwn-017
+name: Real Login
+slug: 017-real-login
+original_name: Real Login
+competition_id: newstar
+edition_year: 2024
+division_id: null
+round_id: main
+category: pwn
+original_category: Pwn 二进制安全
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-newstar
+  commit: 4646eeb7847ed80082bee28fa1f661faa1a4101f
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim).

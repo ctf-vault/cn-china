@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: fjgys-2023
+competition_id: fjgys
+year: 2023
+name: 福建省第三届工业互联网创新大赛 CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 6
+references: []
+challenge_materials_imported: true
+notes: null

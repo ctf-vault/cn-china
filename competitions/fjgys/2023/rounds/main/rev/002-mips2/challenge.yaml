@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: fjgys-2023-main-rev-002
+name: mips2
+slug: 002-mips2
+original_name: mips2
+competition_id: fjgys
+edition_year: 2023
+division_id: null
+round_id: main
+category: rev
+original_category: Reverse
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-fjgys
+  commit: 5dc739c0caa65d5e4bb2b55c4292560ab869d964
+  original_path: Reverse-mips2
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

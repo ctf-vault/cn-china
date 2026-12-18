@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: zjsdxs-2023
+competition_id: zjsdxs
+year: 2023
+name: 浙江省大学生网络与信息安全竞赛 CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 11
+references: []
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,3 @@
+## Misc - Chaotic_Flight
+
+> This is the last message sent by the undercover Mr.Henon before he was caught. I think there must be something really important hidden in it...

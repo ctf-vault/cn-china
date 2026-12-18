@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: omctf-2024-main-uncategorized-001
+name: OMCTF 2024
+slug: 001-omctf-2024
+original_name: OMCTF 2024
+competition_id: omctf
+edition_year: 2024
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-OMCTF
+  commit: 7e8dbf2c32cf85e5c3f937d14edd500f01afdda5
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: true
+  modifications:
+  - path: solvers/
+    reason: Solver/writeup files moved out of original/ into solvers/ preserving relative hierarchy; contents unmodified.
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: 'Solver/writeup files relocated to solvers/: writeup.pdf.'

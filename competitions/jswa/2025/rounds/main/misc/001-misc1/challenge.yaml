@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: jswa-2025-main-misc-001
+name: misc1
+slug: 001-misc1
+original_name: misc1
+competition_id: jswa
+edition_year: 2025
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2025-jswa
+  commit: 058bb9a1e90577687c7f838361a98a989bf66ed9
+  original_path: misc1
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

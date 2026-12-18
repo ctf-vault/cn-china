@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: hk-cert-ctf-2025
+competition_id: hk-cert-ctf
+year: 2025
+name: HKCERT CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 51
+references: []
+challenge_materials_imported: true
+notes: null

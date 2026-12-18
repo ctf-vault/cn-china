@@ -1,0 +1,18 @@
+schema_version: '1.0'
+id: shenyang-car
+name: 中国（沈阳）智能网联汽车大赛 天融信杯 信息安全攻防赛 CTF
+country: CN
+organizer:
+  name: null
+  website: null
+website: null
+description: null
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references: []
+notes: null

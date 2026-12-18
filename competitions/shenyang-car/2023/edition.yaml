@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: shenyang-car-2023
+competition_id: shenyang-car
+year: 2023
+name: 中国（沈阳）智能网联汽车大赛 天融信杯 信息安全攻防赛 CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 12
+references: []
+challenge_materials_imported: true
+notes: null

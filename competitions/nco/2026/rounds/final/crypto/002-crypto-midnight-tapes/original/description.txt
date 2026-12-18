@@ -1,0 +1,3 @@
+假如我直接省略S盒
+
+Challenge Type: StaticAttachment

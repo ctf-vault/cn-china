@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: nco-2026-final-crypto-001
+name: Crypto-Echo_Badges
+slug: 001-crypto-echo-badges
+original_name: Crypto-Echo_Badges
+competition_id: nco
+edition_year: 2026
+division_id: null
+round_id: final
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-NCO-Final
+  commit: 4773766efa08be2d5e0cb4aba4794d6dd22314ef
+  original_path: crypto/Crypto-Echo_Badges
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

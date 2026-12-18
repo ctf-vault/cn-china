@@ -1,0 +1,5 @@
+> 美妙的逻辑运算
+
+flag 格式为 `NCO26{.*}`
+
+Challenge Type: StaticAttachment

@@ -1,0 +1,3 @@
+“通常这些宝贝都很贵，但今天嘛......"店主狡黠地眨了眨眼，"你可以自己定价！”
+
+Challenge Type: DynamicContainer

@@ -1,0 +1,3 @@
+你是一个寻找宝藏的人，有一天，你听说了一个神奇的藏宝室，可以找到任何一个地方的宝藏。
+
+Challenge Type: DynamicContainer

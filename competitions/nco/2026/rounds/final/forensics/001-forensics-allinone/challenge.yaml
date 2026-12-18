@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: nco-2026-final-forensics-001
+name: Forensics-ALLINONE
+slug: 001-forensics-allinone
+original_name: Forensics-ALLINONE
+competition_id: nco
+edition_year: 2026
+division_id: null
+round_id: final
+category: forensics
+original_category: forensics
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-NCO-Final
+  commit: 4773766efa08be2d5e0cb4aba4794d6dd22314ef
+  original_path: forensics/Forensics-ALLINONE
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,6 @@
+### SilentWeights
+
+> Silent Weights 是一起 AI 模型泄露事件的调查样本。
+> 某企业安全团队发现，一份内部视觉识别模型的训练结果被上传到了外部网盘。模型所有者确认，本次训练任务没有使用额外适配组件，但泄露文件的体积和训练日志均存在异常。
+> 请分析附件中的模型文件和辅助材料，恢复被隐藏的内部资料，并提交最终 flag。
+> [附件下载](https://github.com/CTF-Archives/2026-WQB-Quals/releases/download/attachments/SilentWeights_367c1179ccb1339df487d17c0e7242bf.zip)

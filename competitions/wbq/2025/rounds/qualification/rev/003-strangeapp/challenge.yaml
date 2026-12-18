@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: wbq-2025-qualification-rev-003
+name: strangeApp
+slug: 003-strangeapp
+original_name: strangeApp
+competition_id: wbq
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: rev
+original_category: reverse
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2025-WQB-Quals
+  commit: 5b332c7dc249fab07e9a40c925477d7db8e83cf7
+  original_path: attachments/reverse/strangeApp
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: meituan-2022
+competition_id: meituan
+year: 2022
+name: 美团高校赛 CTF 2022
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 5
+references: []
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: qwbs-2023
+competition_id: qwbs
+year: 2023
+name: 强网杯 全国网络安全挑战赛 CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 44
+references: []
+challenge_materials_imported: true
+notes: null

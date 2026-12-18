@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: qwbs-2026-main-misc-008
+name: 强网-iov-车内总线摆渡 (4)
+slug: 008-iov-4
+original_name: 强网-iov-车内总线摆渡 (4)
+competition_id: qwbs
+edition_year: 2026
+division_id: null
+round_id: main
+category: misc
+original_category: iov
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-qwbhy-iov-security
+  commit: 572da56683424d09246bf50fab9fc3db5f10949d
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

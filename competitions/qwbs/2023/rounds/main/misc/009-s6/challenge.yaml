@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: qwbs-2023-main-misc-015
+name: 强网杯 S6 青少年 线下赛题目存档
+slug: 009-s6
+original_name: 强网杯 S6 青少年 线下赛题目存档
+competition_id: qwbs
+edition_year: 2023
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-qwbS6qsn
+  commit: 56ecb5d9527fe3ca57580e4b9dc690c38903db6c
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

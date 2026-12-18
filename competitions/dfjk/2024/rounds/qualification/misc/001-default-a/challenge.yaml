@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: dfjk-2024-qualification-misc-001
+name: default.a
+slug: 001-default-a
+original_name: default.a
+competition_id: dfjk
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: misc
+original_category: Misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-dfjk
+  commit: 25f9abb7e5250530a884926454962c335dd1662e
+  original_path: Misc
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

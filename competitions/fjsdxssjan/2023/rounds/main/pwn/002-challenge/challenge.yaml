@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: fjsdxssjan-2023-main-pwn-002
+name: 调皮的复读姬
+slug: 002-challenge
+original_name: 调皮的复读姬
+competition_id: fjsdxssjan
+edition_year: 2023
+division_id: null
+round_id: main
+category: pwn
+original_category: Pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-fjsdxssjan
+  commit: d15dd5d646b4df12f2057e11c472044e0d9c8f9f
+  original_path: Pwn-调皮的复读姬
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

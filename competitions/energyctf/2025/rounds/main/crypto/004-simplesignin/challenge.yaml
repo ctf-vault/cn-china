@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: energyctf-2025-main-crypto-004
+name: simpleSignin
+slug: 004-simplesignin
+original_name: simpleSignin
+competition_id: energyctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: crypto
+original_category: Crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/energyCTF2025
+  commit: 13b5733f0ea8a4aaa5b126ed8058d92b4ce4223d
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

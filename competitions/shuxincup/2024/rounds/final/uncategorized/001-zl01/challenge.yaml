@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: shuxincup-2024-final-uncategorized-001
+name: ZL01新型数据安全治理参赛手册
+slug: 001-zl01
+original_name: ZL01新型数据安全治理参赛手册
+competition_id: shuxincup
+edition_year: 2024
+division_id: null
+round_id: final
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-Shuxincup-Finals
+  commit: 4c4b704afb717a3d0efdd44ebfb7e9e5720fe745
+  original_path: ZL01新型数据安全治理参赛手册.docx
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

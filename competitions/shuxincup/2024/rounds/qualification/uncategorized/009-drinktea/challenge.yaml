@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: shuxincup-2024-qualification-uncategorized-009
+name: drinktea
+slug: 009-drinktea
+original_name: drinktea
+competition_id: shuxincup
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: uncategorized
+original_category: 南北部赛区
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-ShuXinCup-sjaq
+  commit: 0467376c478116f64356f1f1c0c10f9881b3da6d
+  original_path: 南北部赛区/drinktea
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

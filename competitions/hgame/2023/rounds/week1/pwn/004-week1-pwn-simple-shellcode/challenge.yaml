@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: hgame-2023-week1-pwn-004
+name: Week1 Pwn simple_shellcode
+slug: 004-week1-pwn-simple-shellcode
+original_name: Week1 Pwn simple_shellcode
+competition_id: hgame
+edition_year: 2023
+division_id: null
+round_id: week1
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-hgame-week1-pwn-simple_shellcode
+  commit: fda4f6cf9540847f85e0e8a2a9a9dd5b129ea4ca
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-dockerhub.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  - path: .github/workflows/docker-github.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: hgame-2023-week1-pwn-002
+name: Week1 Pwn easy_overflow
+slug: 002-week1-pwn-easy-overflow
+original_name: Week1 Pwn easy_overflow
+competition_id: hgame
+edition_year: 2023
+division_id: null
+round_id: week1
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-hgame-week1-pwn-easy_overflow
+  commit: f2db6f8a787d977e306aff1ac7c6ab8c4e1e9a2f
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-dockerhub.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  - path: .github/workflows/docker-github.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

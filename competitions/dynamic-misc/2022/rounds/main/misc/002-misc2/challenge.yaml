@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: dynamic-misc-2022-main-misc-002
+name: MISC2
+slug: 002-misc2
+original_name: MISC2
+competition_id: dynamic-misc
+edition_year: 2022
+division_id: null
+round_id: main
+category: misc
+original_category: MISC
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2022-CTF-Dynamic-Misc
+  commit: 7512e67a939e7f81044205fd1bdf568e409b2a23
+  original_path: MISC2
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

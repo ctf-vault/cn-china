@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: pengchengcup-2025
+competition_id: pengchengcup
+year: 2025
+name: 鹏城杯 联邦网络靶场协同攻防演练 CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 33
+references: []
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: qualification
+competition_id: bluehat
+edition_year: 2023
+division_id: null
+name: Qualification
+original_name: null
+sequence: 1
+type: qualification
+delivery: null
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: 9
+  participant_count: null
+references: []
+verification: corroborated
+notes: null

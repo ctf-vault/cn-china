@@ -1,0 +1,18 @@
+schema_version: '1.0'
+id: zeekr
+name: 极氪全球汽车网络安全挑战赛 CTF
+country: CN
+organizer:
+  name: null
+  website: null
+website: null
+description: null
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references: []
+notes: null

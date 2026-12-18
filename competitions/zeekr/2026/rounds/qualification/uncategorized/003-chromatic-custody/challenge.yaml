@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: zeekr-2026-qualification-uncategorized-003
+name: Chromatic Custody
+slug: 003-chromatic-custody
+original_name: Chromatic Custody
+competition_id: zeekr
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-Zeekr-Cybersecurity-Quals
+  commit: cd0fc5b2812a2b9abfae6dee0380490ab3cc719e
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

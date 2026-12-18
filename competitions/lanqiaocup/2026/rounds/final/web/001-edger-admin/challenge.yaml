@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: lanqiaocup-2026-final-web-001
+name: edger_admin
+slug: 001-edger-admin
+original_name: edger_admin
+competition_id: lanqiaocup
+edition_year: 2026
+division_id: null
+round_id: final
+category: web
+original_category: 数据库安全
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-LanqiaoCup-Finals
+  commit: 75d9e559bfc06a23439fe2c52abcd2075fcad199
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

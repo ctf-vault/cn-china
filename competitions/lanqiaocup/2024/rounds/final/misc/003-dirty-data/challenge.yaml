@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: lanqiaocup-2024-final-misc-002
+name: dirty_data
+slug: 003-dirty-data
+original_name: dirty_data
+competition_id: lanqiaocup
+edition_year: 2024
+division_id: null
+round_id: final
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-LanqiaoCup-Finals
+  commit: 041ae9ec3187031254afb27b9e6cfd7bb34f66cd
+  original_path: dirty_data
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .idea/.gitignore
+    reason: Editor settings, not challenge material.
+  - path: .idea/dirty_data.iml
+    reason: Editor settings, not challenge material.
+  - path: .idea/inspectionProfiles/Project_Default.xml
+    reason: Editor settings, not challenge material.
+  - path: .idea/modules.xml
+    reason: Editor settings, not challenge material.
+  - path: .idea/php.xml
+    reason: Editor settings, not challenge material.
+  - path: .idea/sqldialects.xml
+    reason: Editor settings, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

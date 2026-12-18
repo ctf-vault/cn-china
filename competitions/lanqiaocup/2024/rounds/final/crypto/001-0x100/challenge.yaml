@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: lanqiaocup-2024-final-crypto-001
+name: '0x100'
+slug: 001-0x100
+original_name: '0x100'
+competition_id: lanqiaocup
+edition_year: 2024
+division_id: null
+round_id: final
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-LanqiaoCup-Finals
+  commit: 041ae9ec3187031254afb27b9e6cfd7bb34f66cd
+  original_path: '0x100'
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

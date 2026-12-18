@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: ccb-ciscn-2022-main-pwn-002
+name: 2022 长城杯高校组 Pwn glibc_master
+slug: 002-2022-pwn-glibc-master
+original_name: 2022 长城杯高校组 Pwn glibc_master
+competition_id: ccb-ciscn
+edition_year: 2022
+division_id: null
+round_id: main
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2022-ccbgx-pwn-glibc_master
+  commit: cd5256ba1fed1fae6e8b1d3d84784ffc3f417573
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-dockerhub.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  - path: .github/workflows/docker-github.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

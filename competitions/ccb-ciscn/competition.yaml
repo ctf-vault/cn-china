@@ -1,0 +1,18 @@
+schema_version: '1.0'
+id: ccb-ciscn
+name: CISCN 全国大学生信息安全竞赛（创新实践能力赛） CTF
+country: CN
+organizer:
+  name: null
+  website: null
+website: null
+description: null
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references: []
+notes: null

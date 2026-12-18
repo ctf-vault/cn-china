@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: ccb-ciscn-2024-qualification-web-011
+name: hello_web
+slug: 011-hello-web
+original_name: hello_web
+competition_id: ccb-ciscn
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: web
+original_category: WEB安全
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-CCB-CISCN-Quals
+  commit: a1e54221f7aa7f2e8e2c2eac58701220530331df
+  original_path: README.md (README.md)
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim).

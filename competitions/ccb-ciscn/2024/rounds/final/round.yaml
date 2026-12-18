@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: final
+competition_id: ccb-ciscn
+edition_year: 2024
+division_id: null
+name: Final
+original_name: null
+sequence: 1
+type: final
+delivery: null
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: 7
+  participant_count: null
+references: []
+verification: corroborated
+notes: null

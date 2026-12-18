@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: openharmony-2025-main-uncategorized-001
+name: 2025-OpenHarmonyCTF
+slug: 001-2025-openharmonyctf
+original_name: 2025-OpenHarmonyCTF
+competition_id: openharmony
+edition_year: 2025
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2025-OpenHarmonyCTF
+  commit: 39a156b72661eadcb27730eb336ff86fd8362fa3
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: wdb-2024-semifinal-uncategorized-001
+name: 半决赛 安全运营挑战赛 (2)
+slug: 001-2
+original_name: 半决赛 安全运营挑战赛 (2)
+competition_id: wdb
+edition_year: 2024
+division_id: null
+round_id: semifinal
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-wdb-Semis-IncidentResponse
+  commit: 9ef3174101e793dc41d8ec5ee6b00e712e95bc84
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

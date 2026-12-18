@@ -1,0 +1,18 @@
+schema_version: '1.0'
+id: icgsc
+name: 工业信息安全技能大赛 CTF
+country: CN
+organizer:
+  name: null
+  website: null
+website: null
+description: null
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references: []
+notes: null

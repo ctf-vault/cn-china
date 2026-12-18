@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: icgsc-2026
+competition_id: icgsc
+year: 2026
+name: 工业信息安全技能大赛 CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 16
+references: []
+challenge_materials_imported: true
+notes: null

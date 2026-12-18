@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: unclassified-single-challenge-2023-main-uncategorized-001
+name: '*CTF2023 DeadGame（已由 starctf 收录）'
+slug: 001-ctf2023-deadgame-starctf
+original_name: '*CTF2023 DeadGame（已由 starctf 收录）'
+competition_id: unclassified-single-challenge
+edition_year: 2023
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-StarCTF-DeadGame
+  commit: c61056e6403201fe5156641bb7b4da6114e3a905
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

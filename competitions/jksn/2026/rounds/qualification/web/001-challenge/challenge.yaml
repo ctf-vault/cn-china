@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: jksn-2026-qualification-web-001
+name: 教师面板
+slug: 001-challenge
+original_name: 教师面板
+competition_id: jksn
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: web
+original_category: Web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-jksn-quals
+  commit: 4797fb3ed63300b6f6ceb4456b57d01962516129
+  original_path: 中学组-第一轮/Web/4.教师面板
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

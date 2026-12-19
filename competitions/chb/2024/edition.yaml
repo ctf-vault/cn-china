@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: chb-2024
 competition_id: chb
 year: 2024
-name: 楚慧杯 湖北省网络与数据安全实践能力竞赛 CTF 2024
+name: Chuhui Cup Hubei Provincial Network and Data Security Practice Competition 2024
 status: completed
 verification: corroborated
 dates:

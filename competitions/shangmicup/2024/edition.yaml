@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: shangmicup-2024
 competition_id: shangmicup
 year: 2024
-name: 熵密杯 密码应用安全挑战赛 CTF 2024
+name: Shangmi Cup Cryptographic Application Security Challenge 2024
 status: completed
 verification: corroborated
 dates:

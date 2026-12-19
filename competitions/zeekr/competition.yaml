@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: zeekr
-name: 极氪全球汽车网络安全挑战赛 CTF
+name: Zeekr Global Automotive Cybersecurity Challenge
 country: CN
 organizer:
-  name: null
+  name: Zeekr (Geely)
   website: null
 website: null
-description: null
+description: Zeekr Global Automotive Cybersecurity Challenge 2026 (极氪全球汽车网络安全挑战赛), online qualification; flag prefix GEELY{}.
 metadata:
   established_year: 2026
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2026-Zeekr-Cybersecurity-Quals repository
+  url: https://github.com/CTF-Archives/2026-Zeekr-Cybersecurity-Quals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 2026极氪全球汽车网络安全挑战赛(线上赛). Scope review: global event hosted by Chinese company Zeekr/Geely; in-scope status to confirm.'

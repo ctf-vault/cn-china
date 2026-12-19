@@ -6,7 +6,7 @@ organizer:
   name: null
   website: null
 website: null
-description: null
+description: HGAME is an annual Chinese university cybersecurity CTF organized by the Vidar association (HGAME 2023 week-based CTF).
 metadata:
   established_year: 2023
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2023-hgame repositories
+  url: https://github.com/orgs/CTF-Archives/repositories?q=hgame
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: HGAME 2023 WEEK1–WEEK4 (by Vidar association); flag prefix hgame{...}. 2023 edition archived as 17 single-challenge source repos.'

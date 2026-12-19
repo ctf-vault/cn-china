@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: jswa
-name: 江苏省大学生网络空间安全知识技能大赛 CTF
+name: Jiangsu Provincial College Students Cyberspace Security Knowledge and Skills Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Jiangsu Provincial College Students Cyberspace Security Knowledge and Skills Competition (江苏省大学生网络空间安全知识技能大赛), 7th edition, 2025.
 metadata:
   established_year: 2025
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2025-jswa repository
+  url: https://github.com/CTF-Archives/2025-jswa
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 2025年江苏省第七届大学生网络空间安全知识技能大赛.'

@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: ycb
-name: 羊城杯 粤港澳大湾区网络安全大赛 CTF
+name: Yangcheng Cup Greater Bay Area Cybersecurity Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Yangcheng Cup (羊城杯) is the Greater Bay Area Cybersecurity Competition in Guangdong (羊城杯粤港澳大湾区网络安全大赛), named after Guangzhou's alias Yangcheng (羊城).
 metadata:
   established_year: 2024
   recurring: true
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2026-YCB-Quals repository
+  url: https://github.com/CTF-Archives/2026-YCB-Quals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official names: 2024年“羊城杯”粤港澳大湾区网络安全大赛【本科组】CTF夺旗赛; 2026年“羊城杯”网络安全大赛初赛. 2024 edition is the undergraduate division (本科组). 2026 archives only the qualifying round.'

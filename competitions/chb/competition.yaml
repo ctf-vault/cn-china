@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: chb
-name: 楚慧杯 湖北省网络与数据安全实践能力竞赛 CTF
+name: Chuhui Cup Hubei Provincial Network and Data Security Practice Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Chuhui Cup (楚慧杯) is the 9th Hubei Provincial Network and Data Security Practice Competition (湖北省网络与数据安全实践能力竞赛, 2024).
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2024-chb repository
+  url: https://github.com/CTF-Archives/2024-chb
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 2024 年第九届“楚慧杯”湖北省网络与数据安全实践能力竞赛.'

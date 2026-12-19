@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: jksn
-name: 极客少年挑战赛 CTF
+name: Geek Youth Challenge
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Geek Youth Challenge (极客少年挑战赛) is a Chinese youth cybersecurity CTF competition with primary school and middle school groups.
 metadata:
   established_year: 2025
   recurring: true
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2025-jksn-quals repository
+  url: https://github.com/CTF-Archives/2025-jksn-quals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第五届极客少年挑战赛. 2025 editions include 初赛 (小学组/中学组, two sessions) and 决赛 (2025-08-29). 2026 qualifiers archived (中学组 第一轮).'

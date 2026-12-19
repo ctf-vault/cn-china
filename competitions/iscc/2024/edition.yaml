@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: iscc-2024
 competition_id: iscc
 year: 2024
-name: ISCC 信息安全与对抗技术竞赛 CTF 2024
+name: ISCC Information Security and Countermeasures Contest 2024
 status: completed
 verification: corroborated
 dates:

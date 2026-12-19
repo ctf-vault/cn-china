@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: ds-contest-2022
 competition_id: ds-contest
 year: 2022
-name: 数据安全大赛 CTF 2022
+name: Data Security Competition 2022
 status: completed
 verification: needs_scope_review
 dates:

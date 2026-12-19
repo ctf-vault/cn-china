@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: lanqiaocup
-name: 蓝桥杯 软件赛网络安全赛项 CTF
+name: Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category
 country: CN
 organizer:
   name: null
   website: null
-website: null
-description: null
+website: https://www.lanqiao.cn/
+description: Lanqiao Cup (蓝桥杯全国软件和信息技术专业人才大赛) is a national software and information technology competition in China. The archive holds the Cybersecurity category (网络安全赛项) of its software contest.
 metadata:
   established_year: 2024
   recurring: true
@@ -14,5 +14,13 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: Lanqiao official website
+  url: https://www.lanqiao.cn/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTF-Archives 2026-LanqiaoCup-Quals repository
+  url: https://github.com/CTF-Archives/2026-LanqiaoCup-Quals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official names: 第十七届蓝桥杯大赛-软件赛网络安全赛项; 2024/2025 蓝桥杯网络安全赛道全国总决赛. Organizer of 蓝桥杯: 工业和信息化部人才交流中心 and 教育部全国高等学校学生信息咨询与就业指导中心 (per Wikipedia/大赛章程); technical support 国信蓝桥教育科技股份有限公司.'

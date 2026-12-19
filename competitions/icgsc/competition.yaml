@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: icgsc
-name: 工业信息安全技能大赛 CTF
+name: Industrial Information Security Skills Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Industrial Information Security Skills Competition (工业信息安全技能大赛) is a Chinese competition focused on industrial control system and industrial information security.
 metadata:
   established_year: 2024
   recurring: true
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2026-ICSC-ICS-Champ repository
+  url: https://github.com/CTF-Archives/2026-ICSC-ICS-Champ
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official names: 第八届/第十届工业信息安全技能大赛; 第八届“三峡杯”工控安全锦标赛. 2024 edition is 线上初赛 (三峡杯), 2025 edition is 第八届 决赛, 2026 edition is 第十届 工控安全锦标赛.'

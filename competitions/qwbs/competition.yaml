@@ -1,12 +1,13 @@
 schema_version: '1.0'
 id: qwbs
-name: 强网杯 全国网络安全挑战赛 CTF
+name: Qiangwang Cup National Cybersecurity Challenge
 country: CN
 organizer:
-  name: null
-  website: null
-website: null
-description: null
+  name: Henan Cyberspace Administration; Henan Provincial Department of Education; Zhengzhou Municipal People's Government; PLA Information Engineering University; Zhengzhou University; Cyber Security Association
+    of China
+  website: https://www.qiangwangbei.com/
+website: https://www.qiangwangbei.com/
+description: Qiangwang Cup (强网杯) is the National Cybersecurity Challenge of China (强网杯全国网络安全挑战赛), a national cybersecurity competition with qualification/final, youth and industry tracks.
 metadata:
   established_year: 2023
   recurring: true
@@ -14,5 +15,14 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: Qiangwang Cup official website
+  url: https://www.qiangwangbei.com/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTFtime competition page (Qiangwang Cup)
+  url: https://ctftime.org/ctf/510/
+  type: third_party_archive
+  accessed: '2026-12-18'
+notes: 'Official name: 强网杯全国网络安全挑战赛 (官方站点: 第十届“强网杯”全国网络安全挑战赛). Organizational units from official website: 指导单位 中央网信办、河南省人民政府; 主办单位 河南省委网信办、河南省教育厅、郑州市人民政府、信息工程大学、郑州大学、中国网络空间安全协会. Editions 2023-2026 include
+  main challenge, youth special and industry special tracks; grouping review pending.'

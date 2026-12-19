@@ -3,10 +3,10 @@ id: hk-cert-ctf
 name: HKCERT CTF
 country: CN
 organizer:
-  name: null
-  website: null
-website: null
-description: null
+  name: Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT)
+  website: https://ctf.hkcert.org/
+website: https://ctf.hkcert.org/
+description: HKCERT CTF is the Hong Kong Cyber Security New Generation CTF Challenge organized by HKCERT, annual with qualifying and final rounds.
 metadata:
   established_year: 2025
   recurring: false
@@ -14,5 +14,17 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: HKCERT CTF official website
+  url: https://ctf.hkcert.org/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTFtime competition page (HKCERT CTF)
+  url: https://ctftime.org/ctf/529/
+  type: third_party_archive
+  accessed: '2026-12-18'
+- title: CTFtime event 2998 (HKCERT CTF 2025 Qualifying Round)
+  url: https://ctftime.org/event/2998/
+  type: third_party_archive
+  accessed: '2026-12-18'
+notes: 'Official name: 第六届“香港网安夺旗赛2025” (HKCERT CTF 2025). CTFtime event 2998: 2025-12-19 to 2025-12-21 (UTC), online Jeopardy. Scope review: Hong Kong organizer; in-scope status to confirm.'

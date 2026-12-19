@@ -27,8 +27,8 @@ preservation:
   original_structure: true
   modified: true
   modifications:
-  - path: solvers/
-    reason: Solver/writeup files moved out of original/ into solvers/ preserving relative hierarchy; contents unmodified.
+  - path: solvers/unclassified-single-challenge/2023/rounds/main/misc/001-ciscn-pyshell/
+    reason: Solver/writeup files moved out of original/ into top-level solvers/ (sibling to competitions/) preserving relative hierarchy; contents unmodified.
   omissions:
   - path: .github/workflows/docker-image.yml
     reason: Upstream repository workflow/tooling, not challenge material.
@@ -47,4 +47,4 @@ environment:
   requirements: []
 references: []
 verification: unverified
-notes: 'Solver/writeup files relocated to solvers/: exp.py.'
+notes: 'Solver/writeup files relocated to solvers/unclassified-single-challenge/2023/rounds/main/misc/001-ciscn-pyshell/: exp.py.'

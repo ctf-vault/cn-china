@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: omctf-2024
 competition_id: omctf
 year: 2024
-name: 高校网络安全管理运维赛 CTF 2024
+name: University Network Security Management and Operations Competition (OMCTF) 2024
 status: completed
 verification: corroborated
 dates:

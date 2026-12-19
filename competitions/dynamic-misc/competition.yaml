@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: dynamic-misc
-name: 三校联赛 CTF
+name: Three-University League CTF
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Three-university league CTF dynamic Misc challenge archive (三校联赛动态 Misc, 2022). Full event name and organizer unknown.
 metadata:
   established_year: 2022
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2022-CTF-Dynamic-Misc repository
+  url: https://github.com/CTF-Archives/2022-CTF-Dynamic-Misc
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'BLOCKING: 三校联赛 full event name, organizer and host universities unknown. Contains MISC1 and MISC2 dynamic environments from 2022.'

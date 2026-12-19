@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: openharmony
-name: OpenHarmony CTF 专题赛
+name: OpenHarmony CTF Special Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: OpenHarmony CTF Special Competition (OpenHarmony CTF 专题赛), 1st edition, 2025.
 metadata:
   established_year: 2025
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2025-OpenHarmonyCTF repository
+  url: https://github.com/CTF-Archives/2025-OpenHarmonyCTF
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第一届 OpenHarmony CTF 专题赛. README contains only title; attachments in Releases.'

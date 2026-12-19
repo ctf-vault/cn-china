@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: shenyang-car
-name: 中国（沈阳）智能网联汽车大赛 天融信杯 信息安全攻防赛 CTF
+name: China (Shenyang) Intelligent Connected Vehicle Competition - Tianrongxin Cup Information Security Attack-Defense Contest
 country: CN
 organizer:
-  name: null
+  name: Tianrongxin (Topsec)
   website: null
 website: null
-description: null
+description: Third China (Shenyang) Intelligent Connected Vehicle Competition Finals - Tianrongxin Cup Internet of Vehicles Security Competition (中国（沈阳）智能网联汽车大赛决赛 天融信杯 车联网安全大赛).
 metadata:
   established_year: 2023
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2023-ShenYangCarSecurity-CTF repository
+  url: https://github.com/CTF-Archives/2023-ShenYangCarSecurity-CTF
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第三届中国（沈阳）智能网联汽车大赛决赛（沈阳“天融信杯”车联网安全大赛）. Contest held 2023-07-09 in Shenyang per README; team size 1-3.'

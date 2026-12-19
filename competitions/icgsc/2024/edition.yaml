@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: icgsc-2024
 competition_id: icgsc
 year: 2024
-name: 工业信息安全技能大赛 CTF 2024
+name: Industrial Information Security Skills Competition 2024
 status: completed
 verification: corroborated
 dates:

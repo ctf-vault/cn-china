@@ -2,15 +2,15 @@ schema_version: '1.0'
 id: jksn-2025
 competition_id: jksn
 year: 2025
-name: 极客少年挑战赛 CTF 2025
+name: Geek Youth Challenge 2025
 status: completed
 verification: corroborated
 dates:
-  start: null
-  end: null
+  start: '2025-07-19'
+  end: '2025-08-29'
 statistics:
   participant_count: null
   challenge_count: 58
 references: []
 challenge_materials_imported: true
-notes: null
+notes: Qualifying rounds on 2025-07-19/20 and 2025-07-26/27 (primary school and middle school groups, two sessions); final on 2025-08-29 per README.

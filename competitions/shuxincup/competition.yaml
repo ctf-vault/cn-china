@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: shuxincup
-name: 数据安全大赛（数信杯） CTF
+name: Shuxin Cup Data Security Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Shuxin Cup (数信杯) Data Security Competition (数据安全大赛) is a Chinese data security contest with regional points contests and national finals.
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2024-Shuxincup-Finals repository
+  url: https://github.com/CTF-Archives/2024-Shuxincup-Finals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第二届数据安全大赛（数信杯2024）积分争夺赛/全国总决赛. 2024 edition includes 东部/南北部/西部赛区 bundles and three finals sections (数据安全综合场景赛/数据安全技能赛/新型数据安全治理赛).'

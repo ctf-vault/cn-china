@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: wdb
-name: 网鼎杯 网络安全大赛 CTF
+name: Wangding Cup Cybersecurity Competition
 country: CN
 organizer:
   name: null
   website: null
-website: null
-description: null
+website: https://www.wangdingcup.com/
+description: Wangding Cup (网鼎杯) is a national cybersecurity competition in China (网鼎杯网络安全大赛), with group-based qualifying rounds (白虎/青龙/朱雀组) and semifinals.
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,13 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: Wangding Cup official website
+  url: https://www.wangdingcup.com/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTFtime competition page (Wangding Cup)
+  url: https://ctftime.org/ctf/511/
+  type: third_party_archive
+  accessed: '2026-12-18'
+notes: 'Official name: 第四届“网鼎杯”网络安全大赛. 2024 edition includes 白虎/青龙/朱雀组初赛 and 半决赛专项技术挑战赛/安全运营挑战赛. CTFtime id 511; official site https://www.wangdingcup.com/.'

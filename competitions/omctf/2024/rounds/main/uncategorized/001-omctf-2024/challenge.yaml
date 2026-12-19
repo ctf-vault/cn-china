@@ -27,8 +27,8 @@ preservation:
   original_structure: true
   modified: true
   modifications:
-  - path: solvers/
-    reason: Solver/writeup files moved out of original/ into solvers/ preserving relative hierarchy; contents unmodified.
+  - path: solvers/omctf/2024/rounds/main/uncategorized/001-omctf-2024/
+    reason: Solver/writeup files moved out of original/ into top-level solvers/ (sibling to competitions/) preserving relative hierarchy; contents unmodified.
   omissions: []
   checksum_verified: false
   checksums: []
@@ -45,4 +45,4 @@ environment:
   requirements: []
 references: []
 verification: unverified
-notes: 'Solver/writeup files relocated to solvers/: writeup.pdf.'
+notes: 'Solver/writeup files relocated to solvers/omctf/2024/rounds/main/uncategorized/001-omctf-2024/: writeup.pdf.'

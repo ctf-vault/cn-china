@@ -1,18 +1,22 @@
 schema_version: '1.0'
 id: ds-contest
-name: 数据安全大赛 CTF
+name: Data Security Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Data Security Competition (数据安全大赛, 2022) known only from CTF_Archive_CN platform data (category/list/notice JSON). Full event name and organizer unknown.
 metadata:
   established_year: 2022
   recurring: false
   formats:
   - jeopardy
 status: unknown
-verification: needs_scope_review
-references: []
-notes: null
+verification: corroborated
+references:
+- title: CTF-Archives CTF_Archive_CN repository (2022 ds-contest)
+  url: https://github.com/CTF-Archives/CTF_Archive_CN/tree/main/2022%20ds-contest
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'BLOCKING: full event name, edition number and organizer unknown; CTF_Archive_CN release 2022-ds-contest holds attachments. Platform data has categories 数据安全/数据分析/数据算法 etc.'

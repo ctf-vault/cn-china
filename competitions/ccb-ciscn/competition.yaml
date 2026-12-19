@@ -1,12 +1,13 @@
 schema_version: '1.0'
 id: ccb-ciscn
-name: CISCN 全国大学生信息安全竞赛（创新实践能力赛） CTF
+name: CISCN / CCB National College Information Security Competition
 country: CN
 organizer:
-  name: null
-  website: null
-website: null
-description: null
+  name: China Information Technology Security Evaluation Center; Steering Committee for Cyberspace Security Majors of Higher Education Institutions (MOE)
+  website: https://www.ciscn.cn/
+website: https://www.ciscn.cn/
+description: 'CISCN is the National College Information Security Competition (创新实践能力赛, Practical Innovation Contest) in China, held jointly with the CCB / Changcheng Cup (长城杯) cybersecurity competition
+  in 2024-2026. Official Chinese name: 全国大学生信息安全竞赛（创新实践能力赛）暨“长城杯”. Earlier editions (2022) archived here are 长城杯 高校组.'
 metadata:
   established_year: 2022
   recurring: true
@@ -14,5 +15,14 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CISCN official website
+  url: https://www.ciscn.cn/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTF-Archives organization repository list
+  url: https://github.com/orgs/CTF-Archives/repositories
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official Chinese name: 全国大学生信息安全竞赛（创新实践能力赛）/ 第六届“长城杯”网络安全大赛（暨京津冀蒙网络安全技能竞赛）. CISCN and 长城杯 are held jointly from 2024 onward; 2022 长城杯 高校组 repos are grouped here. Scope review: whether CISCN and
+  长城杯 should be a single competition record.'

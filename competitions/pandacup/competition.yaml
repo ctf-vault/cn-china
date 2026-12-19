@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: pandacup
-name: 熊猫杯 CTF
+name: Panda Cup CTF (Sichuan)
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Panda Cup CTF (熊猫杯), Sichuan Province, 2024, with preliminary and final rounds.
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2024-PandaCupCTF repository
+  url: https://github.com/CTF-Archives/2024-PandaCupCTF
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: PandaCupCTF2024 / 2024年四川省熊猫杯（初赛-决赛）. README only; attachments in GitHub Releases.'

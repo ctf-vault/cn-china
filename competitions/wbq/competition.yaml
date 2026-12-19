@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: wbq
-name: 湾区杯 网络安全大赛 CTF
+name: Wanqu Cup Cybersecurity Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Wanqu Cup (湾区杯) is the Greater Bay Area Cybersecurity Competition (湾区杯网络安全大赛) in China.
 metadata:
   established_year: 2025
   recurring: true
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2026-WQB-Quals repository
+  url: https://github.com/CTF-Archives/2026-WQB-Quals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第一届/第二届“湾区杯”网络安全大赛. 2025 archives 初赛（院校组）; 2026 archives 初赛 and 决赛 (网络安全攻防赛 赛道一; 人工智能漏洞挖掘 赛道二).'

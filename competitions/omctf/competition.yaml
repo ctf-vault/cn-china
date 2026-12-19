@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: omctf
-name: 高校网络安全管理运维赛 CTF
+name: University Network Security Management and Operations Competition (OMCTF)
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: OMCTF (高校网络安全管理运维赛) is a Chinese university network security management and operations competition; archive has 2024 edition.
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2024-OMCTF repository
+  url: https://github.com/CTF-Archives/2024-OMCTF
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 2024 高校网络安全管理运维赛 (OMCTF2024, operation and maintenance). Official writeup at https://contest.pku.edu.cn/media/landing_page/writeup.pdf (now in solvers/omctf/2024/rounds/main/uncategorized/001-omctf-2024/writeup.pdf).'

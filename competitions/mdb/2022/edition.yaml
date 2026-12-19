@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: mdb-2022
 competition_id: mdb
 year: 2022
-name: 闽盾杯 CTF 2022
+name: Mindun Cup CTF 2022
 status: completed
 verification: needs_scope_review
 dates:

@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: nco
-name: NCO 国家队选拔 CTF
+name: NCO National Team Selection
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: NCO 2026 national team selection tests (NCO2026 入围测试 and 国家队线下选拔), CTF challenge sets.
 metadata:
   established_year: 2026
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2026-NCO-Quals repository
+  url: https://github.com/CTF-Archives/2026-NCO-Quals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official Chinese name: NCO2026——入围测试 / NCO2026——国家队线下选拔. Full expansion of NCO unknown; scope verification pending.'

@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: longjiancup
-name: 陇剑杯 网络安全大赛 CTF
+name: Longjian Cup Cybersecurity Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Longjian Cup (陇剑杯, named after Gansu province's abbreviation Long) is a Chinese cybersecurity competition.
 metadata:
   established_year: 2023
   recurring: true
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2025-LongjianCup-Finals repository
+  url: https://github.com/CTF-Archives/2025-LongjianCup-Finals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official names: 2023 陇剑杯 线上初赛; 第三届“陇剑杯”网络安全大赛 决赛 (RHG人工智能赛). 2023 archive only includes traffic-analysis attachments and big-file placeholders.'

@@ -2,15 +2,19 @@ schema_version: '1.0'
 id: nest-ctf-2026
 competition_id: nest-ctf
 year: 2026
-name: 强网 拟态防御国际精英挑战赛 CTF 2026
+name: Qiangwang Challenge on Cyber Mimic Defense 2026
 status: completed
 verification: corroborated
 dates:
-  start: null
-  end: null
+  start: '2026-10-31'
+  end: '2026-11-01'
 statistics:
   participant_count: null
   challenge_count: 24
-references: []
+references:
+- title: CTFtime event 3459 (2026 Qiangwang Challenge on Cyber Mimic Defense Qualification)
+  url: https://ctftime.org/event/3459/
+  type: third_party_archive
+  accessed: '2026-12-18'
 challenge_materials_imported: true
-notes: null
+notes: Qualifying round 2026-10-31 to 2026-11-01 (UTC) per CTFtime event 3459; finals (not archived here) 2026-12-03 to 2026-12-06 per CTFtime event 3509.

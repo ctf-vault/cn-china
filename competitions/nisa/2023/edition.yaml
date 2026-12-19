@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: nisa-2023
 competition_id: nisa
 year: 2023
-name: NISA2023 CTF 2023
+name: NISA 2023 CTF 2023
 status: completed
 verification: corroborated
 dates:

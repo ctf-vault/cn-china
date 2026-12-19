@@ -1,18 +1,19 @@
 schema_version: '1.0'
 id: unclassified-single-challenge
-name: 待归属单题仓库
+name: Unclassified Single-Challenge Repositories
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Placeholder grouping for single-challenge CTF-Archives repositories whose event cannot be reliably determined (2023-ciscn-misc-pyshell, 2023-StarCTF-DeadGame, NSSCTF Round 12/15 single challenges).
+  Not an event.
 metadata:
   established_year: 2023
   recurring: false
   formats:
   - jeopardy
 status: unknown
-verification: corroborated
+verification: needs_scope_review
 references: []
-notes: null
+notes: 'BLOCKING: not a real competition; split into source events or mark as duplicates/excluded. 2023-StarCTF-DeadGame is already covered by starctf.'

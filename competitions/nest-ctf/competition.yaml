@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: nest-ctf
-name: 强网 拟态防御国际精英挑战赛 CTF
+name: Qiangwang Challenge on Cyber Mimic Defense
 country: CN
 organizer:
-  name: null
-  website: null
-website: null
-description: null
+  name: LoveFromMimic
+  website: https://nest.pmlabs.com.cn/
+website: https://nest.pmlabs.com.cn/
+description: Qiangwang Challenge on Cyber Mimic Defense (强网拟态防御国际精英挑战赛) is the annual international elite cybersecurity challenge held in Nanjing, China, with online qualification and onsite finals.
 metadata:
   established_year: 2026
   recurring: false
@@ -14,5 +14,22 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: NEST official website
+  url: https://nest.pmlabs.com.cn/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTFtime competition page (Qiangwang Challenge on Cyber Mimic Defense)
+  url: https://ctftime.org/ctf/1212/
+  type: third_party_archive
+  accessed: '2026-12-18'
+- title: CTFtime event 3459 (2026 Qiangwang Challenge on Cyber Mimic Defense Qualification)
+  url: https://ctftime.org/event/3459/
+  type: third_party_archive
+  accessed: '2026-12-18'
+- title: CTFtime event 3509 (2026 Qiangwang Challenge on Cyber Mimic Defense Finals)
+  url: https://ctftime.org/event/3509/
+  type: third_party_archive
+  accessed: '2026-12-18'
+notes: 'Official name: 第九届“强网”拟态防御国际精英挑战赛预选赛 (2026). CTFtime names it "Qiangwang Challenge on Cyber Mimic Defense"; organizer listed as LoveFromMimic; 9th edition 2026 qual 2026-10-31 to 2026-11-01 and
+  finals 2026-12-03 to 2026-12-06. Distinct event from 强网杯 (qwbs).'

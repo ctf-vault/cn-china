@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: fjsdxssjan
-name: 福建省大学生数据安全大赛 技能实践赛 CTF
+name: Fujian Provincial College Students Data Security Competition - Skills Practice Contest
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Fujian Provincial College Students Data Security Competition - Skills Practice Contest (福建省大学生数据安全大赛技能实践赛), a provincial data security CTF in Fujian, China.
 metadata:
   established_year: 2023
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2023-fjsdxssjan repository
+  url: https://github.com/CTF-Archives/2023-fjsdxssjan
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第一届 福建省大学生数据安全大赛技能实践赛 (2023).'

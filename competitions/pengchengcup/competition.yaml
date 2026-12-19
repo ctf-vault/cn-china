@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: pengchengcup
-name: 鹏城杯 联邦网络靶场协同攻防演练 CTF
+name: Pengcheng Cup Federated Cyber Range Cooperation Attack-Defense Exercise
 country: CN
 organizer:
   name: null
   website: null
-website: null
-description: null
+website: https://www.pcl.ac.cn/
+description: Pengcheng Cup (鹏城杯) is the Federated Cyber Range Cooperation Attack-Defense Exercise (联邦网络靶场协同攻防演练) held in Shenzhen (Pengcheng), China.
 metadata:
   established_year: 2024
   recurring: true
@@ -14,5 +14,14 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: Pengcheng Laboratory official website
+  url: https://www.pcl.ac.cn/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTFtime competition page (Peng Cheng – Macau Federation Cybersecurity Range Competition)
+  url: https://ctftime.org/ctf/803/
+  type: third_party_archive
+  accessed: '2026-12-18'
+notes: 'Official name: 第四届/第五届“鹏城杯”联邦网络靶场协同攻防演练（初赛/决赛）. CTFtime page 803 (Peng Cheng – Macau Federation Cybersecurity Range Competition, 2022) may refer to an earlier edition of the same series; relationship
+  unverified. 2024 attachments partly hosted on Baidu pan per README.'

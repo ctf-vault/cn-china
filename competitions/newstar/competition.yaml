@@ -5,8 +5,8 @@ country: CN
 organizer:
   name: null
   website: null
-website: null
-description: null
+website: https://newstar.wiki/
+description: NewStar CTF is a beginner-friendly Chinese university cybersecurity CTF competition; the 2024 edition is published at newstar.wiki (ns.openctf.net).
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,13 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: NewStar CTF documentation site
+  url: https://newstar.wiki/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTF-Archives 2024-newstar repository
+  url: https://github.com/CTF-Archives/2024-newstar
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: NewStar CTF 2024 (大型高校联合新生入门赛事). Repository is MIT licensed (per LICENSE file), released at newstar.wiki/ns.openctf.net.'

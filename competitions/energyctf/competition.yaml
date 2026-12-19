@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: energyctf
-name: 能源网络安全大赛 CTF
+name: Energy Cybersecurity Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Energy Cybersecurity Competition (能源网络安全大赛), 2025, with 社会组 and 能源组 (电网/发电/油气) groups.
 metadata:
   established_year: 2025
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives energyCTF2025 repository
+  url: https://github.com/CTF-Archives/energyCTF2025
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 2025年能源网络安全大赛【社会组】【电网 发电 油气组】.'

@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: ccsssc-2026
 competition_id: ccsssc
 year: 2026
-name: 软件系统安全赛 CTF 2026
+name: Software System Security Competition 2026
 status: completed
 verification: corroborated
 dates:

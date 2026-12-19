@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: sdnsisc
-name: 山东省大学生网络安全技能大赛 CTF
+name: Shandong Provincial College Students Cybersecurity Skills Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Shandong Provincial College Students Cybersecurity Skills Competition (山东省大学生网络安全技能大赛), 12th edition, Pengyun Cup online selection for cybersecurity enthusiasts.
 metadata:
   established_year: 2025
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2025-SDNISC-haixuan repository
+  url: https://github.com/CTF-Archives/2025-SDNISC-haixuan
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: “鹏云杯”第十二届山东省大学生网络安全技能大赛网络安全技术爱好者线上选拔赛 (2025).'

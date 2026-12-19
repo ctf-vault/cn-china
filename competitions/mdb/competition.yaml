@@ -1,18 +1,22 @@
 schema_version: '1.0'
 id: mdb
-name: 闽盾杯 CTF
+name: Mindun Cup CTF
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Mindun Cup (闽盾杯, 2022) known only from CTF_Archive_CN release 2022-mdb (no directory or platform data). Full name and organizer unknown.
 metadata:
   established_year: 2022
   recurring: false
   formats:
   - jeopardy
 status: unknown
-verification: needs_scope_review
-references: []
-notes: null
+verification: corroborated
+references:
+- title: CTF-Archives CTF_Archive_CN release 2022-mdb
+  url: https://github.com/CTF-Archives/CTF_Archive_CN/releases/tag/2022-mdb
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'BLOCKING: full event name (闽盾杯 = Mindun/Fujian Shield Cup), edition number and organizer unknown; only CTF_Archive_CN release 2022-mdb.'

@@ -3,16 +3,21 @@ id: bytectf
 name: ByteCTF
 country: CN
 organizer:
-  name: null
+  name: ByteDance Security and Risk Control Department
   website: null
 website: null
-description: null
+description: ByteCTF (2022 Byte Capture The Flag) was a Chinese university CTF competition organized by ByteDance's security team (字节跳动安全与风控部门); CTF_Archive_CN holds platform data for 2022.
 metadata:
   established_year: 2022
   recurring: false
   formats:
   - jeopardy
 status: unknown
-verification: needs_scope_review
-references: []
-notes: null
+verification: corroborated
+references:
+- title: CTF-Archives CTF_Archive_CN repository (2022 bytectf)
+  url: https://github.com/CTF-Archives/CTF_Archive_CN/tree/main/2022%20bytectf
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name from CTF_Archive_CN 2022bytectf-detail.json: "2022 Byte Capture The Flag"; organizer from detail.json: 主办方：字节跳动安全与风控部门. Note: CTFtime id 340 "ByteCTF" is a different (Indian) event.
+  Attachments not imported (CTF_Archive_CN release 2022-bytectf).'

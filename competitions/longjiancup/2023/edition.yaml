@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: longjiancup-2023
 competition_id: longjiancup
 year: 2023
-name: 陇剑杯 网络安全大赛 CTF 2023
+name: Longjian Cup Cybersecurity Competition 2023
 status: completed
 verification: corroborated
 dates:

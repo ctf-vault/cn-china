@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: meituan-2022
 competition_id: meituan
 year: 2022
-name: 美团高校赛 CTF 2022
+name: Meituan University CTF 2022
 status: completed
 verification: corroborated
 dates:

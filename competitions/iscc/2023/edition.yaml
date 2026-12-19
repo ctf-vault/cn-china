@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: iscc-2023
 competition_id: iscc
 year: 2023
-name: ISCC 信息安全与对抗技术竞赛 CTF 2023
+name: ISCC Information Security and Countermeasures Contest 2023
 status: completed
 verification: corroborated
 dates:

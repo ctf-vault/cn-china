@@ -6,11 +6,15 @@ name: HKCERT CTF 2025
 status: completed
 verification: corroborated
 dates:
-  start: null
-  end: null
+  start: '2025-12-19'
+  end: '2025-12-21'
 statistics:
   participant_count: null
   challenge_count: 51
-references: []
+references:
+- title: CTFtime event 2998 (HKCERT CTF 2025 Qualifying Round)
+  url: https://ctftime.org/event/2998/
+  type: third_party_archive
+  accessed: '2026-12-18'
 challenge_materials_imported: true
-notes: null
+notes: Qualifying round 2025-12-19 to 2025-12-21 (UTC) per CTFtime event 2998; archived repository is the qualifying round only.

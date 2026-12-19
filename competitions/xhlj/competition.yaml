@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: xhlj
-name: 西湖论剑·中国杭州网络安全技能大赛 CTF
+name: West Lake Lunjian Cyber Security Skills Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: West Lake Lunjian (西湖论剑) is the China Hangzhou Cybersecurity Skills Competition (西湖论剑·中国杭州网络安全技能大赛), held in Hangzhou, Zhejiang.
 metadata:
   established_year: 2022
   recurring: true
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2023-xhlj repository
+  url: https://github.com/CTF-Archives/2023-xhlj
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第七届西湖论剑·中国杭州网络安全技能大赛. 2022 editions archived as 11 single-challenge repos; 2023 archive has README (Crypto-Or1cle.md) only.'

@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: bluehat
-name: 蓝帽杯 全国大学生网络安全技能大赛 CTF
+name: BlueHat Cup National College Cybersecurity Skills Competition
 country: CN
 organizer:
-  name: null
+  name: QiAnXin
   website: null
-website: null
-description: null
+website: https://www.qianxin.com/bluehatcup/2023
+description: BlueHat Cup (蓝帽杯) is the National College Cybersecurity Skills Competition organized by QiAnXin (第七届蓝帽杯-全国大学生网络安全技能大赛).
 metadata:
   established_year: 2023
   recurring: false
@@ -14,5 +14,13 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: BlueHat Cup 2023 page
+  url: https://www.qianxin.com/bluehatcup/2023
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTF-Archives 2023-Bluehat-Quals repository
+  url: https://github.com/CTF-Archives/2023-Bluehat-Quals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第七届蓝帽杯-全国大学生网络安全技能大赛初赛. Registration 2023-07-28 to 2023-08-18; contest 2023-08-26 10:00–18:00 (per README).'

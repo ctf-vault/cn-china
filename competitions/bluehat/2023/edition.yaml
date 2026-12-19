@@ -2,15 +2,15 @@ schema_version: '1.0'
 id: bluehat-2023
 competition_id: bluehat
 year: 2023
-name: 蓝帽杯 全国大学生网络安全技能大赛 CTF 2023
+name: BlueHat Cup National College Cybersecurity Skills Competition 2023
 status: completed
 verification: corroborated
 dates:
-  start: null
-  end: null
+  start: '2023-08-26'
+  end: '2023-08-26'
 statistics:
   participant_count: null
   challenge_count: 9
 references: []
 challenge_materials_imported: true
-notes: null
+notes: Contest 2023-08-26 10:00-18:00 per README; registration 2023-07-28 to 2023-08-18.

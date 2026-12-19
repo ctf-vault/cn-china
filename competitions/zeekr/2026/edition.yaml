@@ -2,7 +2,7 @@ schema_version: '1.0'
 id: zeekr-2026
 competition_id: zeekr
 year: 2026
-name: 极氪全球汽车网络安全挑战赛 CTF 2026
+name: Zeekr Global Automotive Cybersecurity Challenge 2026
 status: completed
 verification: corroborated
 dates:

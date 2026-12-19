@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: gujianshan
-name: 古剑山 全国大学生网络攻防大赛 CTF
+name: Gujianshan National College Network Attack-Defense Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Gujianshan (古剑山) National College Network Attack-Defense Competition, 3rd edition, preliminary round, 2025.
 metadata:
   established_year: 2025
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives GuJianShanCTF2025 repository
+  url: https://github.com/CTF-Archives/GuJianShanCTF2025
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: “古剑山”第三届全国大学生网络攻防大赛 初赛.'

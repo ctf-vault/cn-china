@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: meituan
-name: 美团高校赛 CTF
+name: Meituan University CTF
 country: CN
 organizer:
-  name: null
+  name: Meituan
   website: null
 website: null
-description: null
+description: Meituan University CTF (美团高校赛) is a Chinese university cybersecurity contest hosted by Meituan.
 metadata:
   established_year: 2022
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2022-mtgxs repositories
+  url: https://github.com/orgs/CTF-Archives/repositories?q=mtgxs
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 2022 美团高校赛. 5 single-challenge source repos (Pwn/Web) are archived; challenge attachments may be in CTF_Archive_CN release 2022-meituan. Official full competition name not yet verified.'

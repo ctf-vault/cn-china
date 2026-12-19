@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: shangmicup
-name: 熵密杯 密码应用安全挑战赛 CTF
+name: Shangmi Cup Cryptographic Application Security Challenge
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Shangmi Cup (熵密杯) Cryptographic Application Security Challenge (密码应用安全挑战赛), held in Yinchuan, Ningxia in 2024 (invitational).
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2024-shangmicup repository
+  url: https://github.com/CTF-Archives/2024-shangmicup
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第二届“熵密杯”密码应用安全挑战赛（邀请赛）; described in repo as held during the 3rd Western Digital Valley Computing Industry Conference, Yinchuan, Ningxia, early Sept 2024.'

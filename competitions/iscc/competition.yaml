@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: iscc
-name: ISCC 信息安全与对抗技术竞赛 CTF
+name: ISCC Information Security and Countermeasures Contest
 country: CN
 organizer:
-  name: null
-  website: null
-website: null
-description: null
+  name: Information System and Security & Countermeasures Experimental Center (ISCC), Beijing Institute of Technology
+  website: https://www.isclab.org.cn/
+website: https://www.isclab.org.cn/
+description: ISCC (信息安全与对抗技术竞赛) is the Information Security and Countermeasures Contest, an annual Chinese cybersecurity competition organized by the ISCC lab at Beijing Institute of Technology (北京理工大学).
 metadata:
   established_year: 2023
   recurring: true
@@ -14,5 +14,14 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: ISCC lab (ISCC) official website
+  url: https://www.isclab.org.cn/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTF-Archives 2024-ISCC-Quals repository
+  url: https://github.com/CTF-Archives/2024-ISCC-Quals
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official names: 2024年第21届信息安全与对抗技术竞赛; ISCC 2023 分组对抗赛. ISCC = 信息系统及安全对抗实验中心 (Information System and Security & Countermeasures Experimental Center), Beijing Institute of Technology (isclab.org.cn).
+  2023/2024/2025 ISCC-Analysis repos are platform analysis tools, not imported.'

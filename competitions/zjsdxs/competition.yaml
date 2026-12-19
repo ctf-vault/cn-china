@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: zjsdxs
-name: 浙江省大学生网络与信息安全竞赛 CTF
+name: Zhejiang Provincial College Students Network and Information Security Competition
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Zhejiang Provincial College Students Network and Information Security Competition (浙江省大学生网络与信息安全竞赛), an annual provincial collegiate cybersecurity contest in Zhejiang, China.
 metadata:
   established_year: 2023
   recurring: true
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2023-zjsdxs repository
+  url: https://github.com/CTF-Archives/2023-zjsdxs
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official Chinese name: 第七届/第九届浙江省大学生网络与信息安全竞赛. Archived editions: 2023 (第六届决赛题库), 2024 (第七届预赛/决赛), 2026 (第九届预赛).'

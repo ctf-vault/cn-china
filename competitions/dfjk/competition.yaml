@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: dfjk
-name: 巅峰极客 网络安全技能挑战赛 CTF
+name: Dianfeng Geek Cybersecurity Skills Challenge
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Dianfeng Geek (巅峰极客) Cybersecurity Skills Challenge is a Chinese cybersecurity skills competition (巅峰极客网络安全技能挑战赛).
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2024-dfjk repository
+  url: https://github.com/CTF-Archives/2024-dfjk
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name: 第七届“巅峰极客”网络安全技能挑战赛初赛 (2024). Only 2024 qualification is archived.'

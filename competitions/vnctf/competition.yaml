@@ -3,10 +3,10 @@ id: vnctf
 name: VNCTF
 country: CN
 organizer:
-  name: null
-  website: null
-website: null
-description: null
+  name: V&N Team
+  website: https://vnteam.cn/
+website: https://vnteam.cn/vnctf/
+description: VNCTF is a Chinese CTF competition organized by V&N Team (vnteam.cn). The archive only has the VNCTF2024 Misc OnlyLocalSql source repository.
 metadata:
   established_year: 2024
   recurring: false
@@ -14,5 +14,13 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: VNCTF official website (V&N Team)
+  url: https://vnteam.cn/vnctf/
+  type: official_website
+  accessed: '2026-12-18'
+- title: CTFtime competition page (VNCTF)
+  url: https://ctftime.org/ctf/1299/
+  type: third_party_archive
+  accessed: '2026-12-18'
+notes: 'Official name: VNCTF2024; only one challenge source repo (OnlyLocalSql) is archived from CTF-Archives. Decorative flag prefix? VNCTF uses vnctf{} per challenge files.'

@@ -1,12 +1,12 @@
 schema_version: '1.0'
 id: fjgys
-name: 福建省第三届工业互联网创新大赛 CTF
+name: Fujian 3rd Industrial Internet Innovation Competition CTF
 country: CN
 organizer:
   name: null
   website: null
 website: null
-description: null
+description: Fujian 3rd Industrial Internet Innovation Competition CTF (福建省第三届工业互联网创新大赛CTF, 2023), from the repository description (no README).
 metadata:
   established_year: 2023
   recurring: false
@@ -14,5 +14,9 @@ metadata:
   - jeopardy
 status: unknown
 verification: corroborated
-references: []
-notes: null
+references:
+- title: CTF-Archives 2023-fjgys repository
+  url: https://github.com/CTF-Archives/2023-fjgys
+  type: official_repository
+  accessed: '2026-12-18'
+notes: 'Official name as stated in repository description: 2023 福建省第三届工业互联网创新大赛CTF. Organizer not verified.'

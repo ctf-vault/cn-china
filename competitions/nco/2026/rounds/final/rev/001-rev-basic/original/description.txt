@@ -1,0 +1,5 @@
+> 熟悉又陌生
+
+flag 格式为 `NCO26{.*}`
+
+Challenge Type: StaticAttachment

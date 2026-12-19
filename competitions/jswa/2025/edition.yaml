@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: jswa-2025
+competition_id: jswa
+year: 2025
+name: 江苏省大学生网络空间安全知识技能大赛 CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 10
+references: []
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: wbq-2026-qualification-pwn-006
+name: VaultKeeper
+slug: 006-vaultkeeper
+original_name: VaultKeeper
+competition_id: wbq
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: pwn
+original_category: PWN
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-WQB-Quals
+  commit: 8f8c0b398f551e48b87369a6ec4fc4e99a4d8972
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

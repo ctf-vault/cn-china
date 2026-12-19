@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: ccb-ciscn-2024-final-rev-001
+name: 固件分析
+slug: 001-challenge
+original_name: 固件分析
+competition_id: ccb-ciscn
+edition_year: 2024
+division_id: null
+round_id: final
+category: rev
+original_category: 逆向分析
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-CISCN-Finals-ICS
+  commit: 2dca39cde2a6c1658300ee9401c0ef7396af6d7b
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

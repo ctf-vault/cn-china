@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: gujianshan-2025
+competition_id: gujianshan
+year: 2025
+name: 古剑山 全国大学生网络攻防大赛 CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 17
+references: []
+challenge_materials_imported: true
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: nest-ctf-2026-qualification-web-003
+name: Ingress Control
+slug: 003-ingress-control
+original_name: Ingress Control
+competition_id: nest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: web
+original_category: Web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/NESTCTF2026-Quals
+  commit: 1892107bee220aa258ea2dd799aad834203b0fdd
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

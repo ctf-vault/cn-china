@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: dfjk-2024
+competition_id: dfjk
+year: 2024
+name: 巅峰极客 网络安全技能挑战赛 CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 4
+references: []
+challenge_materials_imported: true
+notes: null

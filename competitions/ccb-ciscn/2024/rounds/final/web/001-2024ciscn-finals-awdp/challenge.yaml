@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: ccb-ciscn-2024-final-web-001
+name: 2024CISCN-Finals-AWDP
+slug: 001-2024ciscn-finals-awdp
+original_name: 2024CISCN-Finals-AWDP
+competition_id: ccb-ciscn
+edition_year: 2024
+division_id: null
+round_id: final
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-CISCN-Finals-AWDP
+  commit: ef60a7b46aafc82ff9b63070069c0d259d84c5d0
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

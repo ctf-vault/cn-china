@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: icgsc-2025-final-ai-001
+name: 对抗检测靶场
+slug: 001-challenge
+original_name: 对抗检测靶场
+competition_id: icgsc
+edition_year: 2025
+division_id: null
+round_id: final
+category: ai
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2025-gyxxaqjnds-Finals
+  commit: 30cddd28c1b9f55c90ab6cf2da39bf3dc0a7c89e
+  original_path: 对抗检测靶场
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

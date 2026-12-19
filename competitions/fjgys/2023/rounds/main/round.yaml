@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: main
+competition_id: fjgys
+edition_year: 2023
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: null
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: 6
+  participant_count: null
+references: []
+verification: corroborated
+notes: null

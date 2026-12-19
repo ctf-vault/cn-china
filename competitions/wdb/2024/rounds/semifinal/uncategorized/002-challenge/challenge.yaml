@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: wdb-2024-semifinal-uncategorized-002
+name: 第四届 网鼎杯 半决赛 专项技术挑战赛
+slug: 002-challenge
+original_name: 第四届 网鼎杯 半决赛 专项技术挑战赛
+competition_id: wdb
+edition_year: 2024
+division_id: null
+round_id: semifinal
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-wdb-Semis-CTF
+  commit: 344d3d96b1ffa56a56bd9abc3c83d557b16d4e01
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: ds-contest-2022
+competition_id: ds-contest
+year: 2022
+name: 数据安全大赛 CTF 2022
+status: completed
+verification: needs_scope_review
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references: []
+challenge_materials_imported: false
+notes: null

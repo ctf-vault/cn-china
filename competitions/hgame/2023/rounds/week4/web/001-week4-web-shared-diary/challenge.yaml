@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: hgame-2023-week4-web-001
+name: Week4 Web shared_diary
+slug: 001-week4-web-shared-diary
+original_name: Week4 Web shared_diary
+competition_id: hgame
+edition_year: 2023
+division_id: null
+round_id: week4
+category: web
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-hgame-week4-web-shared_diary
+  commit: f60295aa99d10c83d14c10ff589f003a08f54d7c
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-image.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: qwbs-2025-qualification-misc-006
+name: Secured Personal Vault
+slug: 006-secured-personal-vault
+original_name: Secured Personal Vault
+competition_id: qwbs
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: misc
+original_category: Misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2025-qwbs9-quals
+  commit: e795649531edab66ab68678a032145b775f8593c
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

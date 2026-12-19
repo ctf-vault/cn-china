@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: ccb-ciscn-2022
+competition_id: ccb-ciscn
+year: 2022
+name: CISCN 全国大学生信息安全竞赛（创新实践能力赛） CTF 2022
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 3
+references: []
+challenge_materials_imported: true
+notes: null

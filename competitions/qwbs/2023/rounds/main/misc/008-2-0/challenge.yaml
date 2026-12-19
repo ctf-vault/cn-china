@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: qwbs-2023-main-misc-012
+name: 谍影重重2.0
+slug: 008-2-0
+original_name: 谍影重重2.0
+competition_id: qwbs
+edition_year: 2023
+division_id: null
+round_id: main
+category: misc
+original_category: Misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-qwbs7
+  commit: 7d202ec4e5f08898b10e04b2ea0a9feaf4ccf9e2
+  original_path: Misc-谍影重重2.0
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

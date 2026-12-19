@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: zjsdxs-2024-final-misc-001
+name: 信创赛道
+slug: 001-challenge
+original_name: 信创赛道
+competition_id: zjsdxs
+edition_year: 2024
+division_id: null
+round_id: final
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-zjsdxs-Finals
+  commit: defd7f43dab5f32826a64ddf8225d15866a5e4e9
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: wbq-2026-final-pwn-001
+name: PortRoute
+slug: 001-portroute
+original_name: PortRoute
+competition_id: wbq
+edition_year: 2026
+division_id: null
+round_id: final
+category: pwn
+original_category: AWDP-PWN
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-WQB-Finals
+  commit: 886df5eb5f85b8aee308c9171c67cec8e7369ddd
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

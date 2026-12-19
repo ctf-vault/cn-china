@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: unclassified-single-challenge-2023-main-uncategorized-004
+name: NSSCTF Round12 strange-python
+slug: 004-nssctf-round12-strange-python
+original_name: NSSCTF Round12 strange-python
+competition_id: unclassified-single-challenge
+edition_year: 2023
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/NSSCTF-Round12-strange-python
+  commit: 2aa4326b600b3001090c0a1d629947f2ec485889
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-image.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

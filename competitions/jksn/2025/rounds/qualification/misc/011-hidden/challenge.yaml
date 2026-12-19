@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: jksn-2025-qualification-misc-011
+name: 小学组 第一场 - Hidden
+slug: 011-hidden
+original_name: 小学组 第一场 - Hidden
+competition_id: jksn
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: misc
+original_category: Misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2025-jksn-quals
+  commit: e96c3279b646085fed661233cfc1f93eccd3f4aa
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

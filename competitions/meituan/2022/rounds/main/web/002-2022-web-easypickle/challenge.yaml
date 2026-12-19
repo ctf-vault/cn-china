@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: meituan-2022-main-web-002
+name: 2022 美团高校赛 Web easypickle
+slug: 002-2022-web-easypickle
+original_name: 2022 美团高校赛 Web easypickle
+competition_id: meituan
+edition_year: 2022
+division_id: null
+round_id: main
+category: web
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2022-mtgxs-web-easypickle
+  commit: 330b426683b0893007a32dcac57f153ce055eb70
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-dockerhub.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  - path: .github/workflows/docker-github.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

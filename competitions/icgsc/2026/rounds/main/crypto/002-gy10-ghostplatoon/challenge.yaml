@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: icgsc-2026-main-crypto-002
+name: GY10-GhostPlatoon
+slug: 002-gy10-ghostplatoon
+original_name: GY10-GhostPlatoon
+competition_id: icgsc
+edition_year: 2026
+division_id: null
+round_id: main
+category: crypto
+original_category: Crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-ICSC-ICS-Champ
+  commit: 82512d66c05398aca580c40ada4df0b65de6d902
+  original_path: Crypto/GY10-GhostPlatoon
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

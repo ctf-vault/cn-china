@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: shangmicup-2024-main-uncategorized-001
+name: shangmibei-master
+slug: 001-shangmibei-master
+original_name: shangmibei-master
+competition_id: shangmicup
+edition_year: 2024
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-shangmicup
+  commit: 8db40673c43083c72ba542a0e119e81795b27059
+  original_path: shangmibei-master
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

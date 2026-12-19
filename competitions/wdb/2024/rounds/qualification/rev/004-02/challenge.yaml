@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: wdb-2024-qualification-rev-004
+name: 白虎组 02
+slug: 004-02
+original_name: 白虎组 02
+competition_id: wdb
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-wdb-baihu
+  commit: f24978ce98a6212a5aab4c6e75544608b46188a2
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

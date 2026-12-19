@@ -1,0 +1,18 @@
+schema_version: '1.0'
+id: wdb
+name: 网鼎杯 网络安全大赛 CTF
+country: CN
+organizer:
+  name: null
+  website: null
+website: null
+description: null
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references: []
+notes: null

@@ -1,0 +1,7 @@
+某台 Windows 备份终端在例行检查后被断电，运维只来得及导出一份内存镜像。你能帮他恢复数据吗。
+
+附件在极域电子教室-文件共享-memory.raw
+
+Challenge Type: StaticAttachment 
+
+this challenge has no attachment

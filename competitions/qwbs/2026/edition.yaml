@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: qwbs-2026
+competition_id: qwbs
+year: 2026
+name: 强网杯 全国网络安全挑战赛 CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 61
+references: []
+challenge_materials_imported: true
+notes: null

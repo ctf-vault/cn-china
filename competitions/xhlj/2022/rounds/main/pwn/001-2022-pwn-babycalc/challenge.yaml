@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: xhlj-2022-main-pwn-001
+name: 2022 西湖论剑 Pwn babycalc
+slug: 001-2022-pwn-babycalc
+original_name: 2022 西湖论剑 Pwn babycalc
+competition_id: xhlj
+edition_year: 2022
+division_id: null
+round_id: main
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2022-xhlj-pwn-babycalc
+  commit: 3f6da000e8f9f57eeba97f5a07b7484c8e5fc7fc
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-dockerhub.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  - path: .github/workflows/docker-github.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

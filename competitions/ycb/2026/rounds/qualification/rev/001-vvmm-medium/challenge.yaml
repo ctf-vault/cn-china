@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: ycb-2026-qualification-rev-001
+name: VVMM (MEDIUM)
+slug: 001-vvmm-medium
+original_name: VVMM (MEDIUM)
+competition_id: ycb
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: rev
+original_category: REVERSE
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2026-YCB-Quals
+  commit: 3ab1085fad2cadb0a2032c4da0227a2a1160375b
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: hgame-2023-week2-pwn-004
+name: Week2 Pwn yukkuri_say
+slug: 004-week2-pwn-yukkuri-say
+original_name: Week2 Pwn yukkuri_say
+competition_id: hgame
+edition_year: 2023
+division_id: null
+round_id: week2
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-hgame-week2-pwn-yukkuri_say
+  commit: 68947e3ee49ceb5a2cf046cf7fbbd8c373d7d245
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-dockerhub.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  - path: .github/workflows/docker-github.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

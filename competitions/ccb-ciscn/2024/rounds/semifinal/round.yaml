@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: semifinal
+competition_id: ccb-ciscn
+edition_year: 2024
+division_id: null
+name: Semifinal
+original_name: null
+sequence: 1
+type: semifinal
+delivery: null
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: 1
+  participant_count: null
+references: []
+verification: corroborated
+notes: null

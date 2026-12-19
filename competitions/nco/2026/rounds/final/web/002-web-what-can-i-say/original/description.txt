@@ -1,0 +1,5 @@
+小明第一次办CTF就被大黑客黑了，请你帮帮他证明WriteUp是可以交上去的
+
+Challenge Type: DynamicContainer 
+
+this challenge has no attachment

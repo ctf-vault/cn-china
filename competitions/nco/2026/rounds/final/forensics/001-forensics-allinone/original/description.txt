@@ -1,0 +1,18 @@
+应急响应人员发现，某内网主机疑似遭到入侵，攻击者的恶意程序已经在系统中运行。虽然终端安全软件曾对相关恶意活动产生告警，但仍未能阻止攻击继续执行。为进一步溯源分析，响应人员保留了受害主机的网络流量与内存镜像 你可以帮助我们还原攻击者窃取了什么数据吗?
+
+附件名:`ALLINONE_attachment.7z` 
+
+压缩包密码: `vQ9!rM2#xT7@Lp4$Zn8%Yk3&Bw6?`
+
+```
+sha256sum ALLINONE_attachment.7z
+81f5d29fd9554054c177985eeb1d5df502d0a98c149e0527f7009f1c0a7cd6a5  ALLINONE_attachment.7z
+解压后
+470ff8252490653a633caa19712a0d3903e5a18b8f488c5bbbf4fcba5bfdcc47  ALLINONE_attachment/evidence.zip
+
+45b304012091fde060f380170c3afaecb6c3bc9485850740eff9c847ea6f9cd8  ALLINONE_attachment/traffic.pcap
+```
+
+Challenge Type: StaticAttachment 
+
+this challenge has no attachment

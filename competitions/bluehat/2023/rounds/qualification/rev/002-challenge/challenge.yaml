@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: bluehat-2023-qualification-rev-002
+name: 瓷砖计算机
+slug: 002-challenge
+original_name: 瓷砖计算机
+competition_id: bluehat
+edition_year: 2023
+division_id: null
+round_id: qualification
+category: rev
+original_category: reverse
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-Bluehat-Quals
+  commit: c9ad1338f80809b6a619e4e14e00f898c96b09b3
+  original_path: reverse/瓷砖计算机
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

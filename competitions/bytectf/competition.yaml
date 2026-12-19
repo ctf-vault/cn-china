@@ -1,0 +1,18 @@
+schema_version: '1.0'
+id: bytectf
+name: ByteCTF
+country: CN
+organizer:
+  name: null
+  website: null
+website: null
+description: null
+metadata:
+  established_year: 2022
+  recurring: false
+  formats:
+  - jeopardy
+status: unknown
+verification: needs_scope_review
+references: []
+notes: null

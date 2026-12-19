@@ -1,0 +1,5 @@
+应急响应人员截获了一段内网主机的流量。HTTP 流里出现过一份调试用 client 脚本，随后内网中有主机开始用 ICMP 和外部地址通信。
+
+请分析 `capture.pcapng`，还原可疑 ICMP C2 的会话、任务和回传数据，并提交 flag。
+
+Challenge Type: StaticAttachment

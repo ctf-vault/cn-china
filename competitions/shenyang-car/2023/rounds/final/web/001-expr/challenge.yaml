@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: shenyang-car-2023-final-web-001
+name: expr
+slug: 001-expr
+original_name: expr
+competition_id: shenyang-car
+edition_year: 2023
+division_id: null
+round_id: final
+category: web
+original_category: Web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-ShenYangCarSecurity-CTF
+  commit: f1b43f1566f856b19aac3cd89b35f4604434ed52
+  original_path: Web/expr.zip
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

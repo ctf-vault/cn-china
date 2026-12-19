@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: xhlj-2022-main-pwn-003
+name: 2022 西湖论剑 Pwn message_board
+slug: 003-2022-pwn-message-board
+original_name: 2022 西湖论剑 Pwn message_board
+competition_id: xhlj
+edition_year: 2022
+division_id: null
+round_id: main
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2022-xhlj-pwn-message_board
+  commit: 7396e3fd0492f406cc0e8af43f4373054abd78e6
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-dockerhub.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  - path: .github/workflows/docker-github.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,16 @@
+schema_version: '1.0'
+id: bluehat-2023
+competition_id: bluehat
+year: 2023
+name: 蓝帽杯 全国大学生网络安全技能大赛 CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 9
+references: []
+challenge_materials_imported: true
+notes: null

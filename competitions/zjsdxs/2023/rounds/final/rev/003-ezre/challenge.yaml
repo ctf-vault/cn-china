@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: zjsdxs-2023-final-rev-003
+name: ezRE
+slug: 003-ezre
+original_name: ezRE
+competition_id: zjsdxs
+edition_year: 2023
+division_id: null
+round_id: final
+category: rev
+original_category: Reverse
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-zjsdxs
+  commit: b6b7e2e330e9d1a70154e1843c9a052be1a0391e
+  original_path: Reverse-ezRE
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

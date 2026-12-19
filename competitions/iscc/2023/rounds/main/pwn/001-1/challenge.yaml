@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: iscc-2023-main-pwn-001
+name: '1'
+slug: 001-1
+original_name: '1'
+competition_id: iscc
+edition_year: 2023
+division_id: null
+round_id: main
+category: pwn
+original_category: PWN高地附件
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-ISCC-Group-stage-match
+  commit: 35bbdce8abf6a62bc4a21bcee1fe329cf7aea201
+  original_path: PWN高地附件-1
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

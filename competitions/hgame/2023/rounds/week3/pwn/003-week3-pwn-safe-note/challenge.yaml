@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: hgame-2023-week3-pwn-003
+name: Week3 Pwn safe_note
+slug: 003-week3-pwn-safe-note
+original_name: Week3 Pwn safe_note
+competition_id: hgame
+edition_year: 2023
+division_id: null
+round_id: week3
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-hgame-week3-pwn-safe_note
+  commit: dc673f358c8a654ccf386d0c5dc46805b2deff6c
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/docker-image.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

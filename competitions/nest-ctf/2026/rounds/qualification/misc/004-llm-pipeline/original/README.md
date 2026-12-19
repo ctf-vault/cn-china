@@ -1,0 +1,5 @@
+### LLM Pipeline
+
+> 在一次生产模型评估之后，某公司的 LLMOps 平台开始出现异常的组件构建和模型加载记录，随后内部 RAG 服务发生敏感内容泄露。利用 Langflow 组件验证沙箱逃逸到达内部 MLflow 服务，在模型注册表中放置一个精心构造的工件，滥用训练器的模型加载供应链以恢复一个内部 Bearer 凭据，并跨越 RAG 服务边界。最后一步是推理有缺陷的系统提示隔离，并使检索到的上下文泄露受保护的运维凭据 `flag{...}`。
+> ----
+> After a production-model evaluation, a company's LLMOps platform began showing anomalous component-build and model-loading records, followed by a sensitive-content leak from an internal RAG service. Use the Langflow component-validation sandbox escape to reach internal MLflow services, place a crafted artifact in the model registry, abuse the trainer's model-loading supply chain to recover an internal Bearer credential, and cross the RAG service boundary. The final step is to reason about flawed system-prompt isolation and cause retrieved context to leak the protected operations credential `flag{...}`.

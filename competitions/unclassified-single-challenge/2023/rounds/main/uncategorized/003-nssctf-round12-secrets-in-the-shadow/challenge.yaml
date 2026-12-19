@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: unclassified-single-challenge-2023-main-uncategorized-003
+name: NSSCTF Round12 Secrets-in-the-Shadow
+slug: 003-nssctf-round12-secrets-in-the-shadow
+original_name: NSSCTF Round12 Secrets-in-the-Shadow
+competition_id: unclassified-single-challenge
+edition_year: 2023
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/NSSCTF-Round12-Secrets-in-the-Shadow
+  commit: 6fe583d12d097722ba3dbfcaa7bda55c3d8d696d
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: .github/workflows/README.md
+    reason: Upstream repository workflow/tooling, not challenge material.
+  - path: .github/workflows/docker-image.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

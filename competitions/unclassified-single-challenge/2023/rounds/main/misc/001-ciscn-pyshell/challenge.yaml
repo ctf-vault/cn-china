@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: unclassified-single-challenge-2023-main-misc-001
+name: CISCN pyshell
+slug: 001-ciscn-pyshell
+original_name: CISCN pyshell
+competition_id: unclassified-single-challenge
+edition_year: 2023
+division_id: null
+round_id: main
+category: misc
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2023-ciscn-misc-pyshell
+  commit: 83bf5f5db8ca07417e45b409ab9c5d1988dba3b9
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: true
+  modifications:
+  - path: solvers/
+    reason: Solver/writeup files moved out of original/ into solvers/ preserving relative hierarchy; contents unmodified.
+  omissions:
+  - path: .github/workflows/docker-image.yml
+    reason: Upstream repository workflow/tooling, not challenge material.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: 'Solver/writeup files relocated to solvers/: exp.py.'

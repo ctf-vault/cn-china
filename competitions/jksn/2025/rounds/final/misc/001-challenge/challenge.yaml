@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: jksn-2025-final-misc-001
+name: 极客少年挑战赛决赛
+slug: 001-challenge
+original_name: 极客少年挑战赛决赛
+competition_id: jksn
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2025-jksn-final
+  commit: 247f1f2b2f8e48c86478fadb4c7c12e596834e1e
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

@@ -1,0 +1,18 @@
+schema_version: '1.0'
+id: nisa
+name: NISA2023 CTF
+country: CN
+organizer:
+  name: null
+  website: null
+website: null
+description: null
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references: []
+notes: null

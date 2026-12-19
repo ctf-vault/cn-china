@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: pengchengcup-2025-qualification-rev-007
+name: pcb5-More_more_Flower
+slug: 007-pcb5-more-more-flower
+original_name: pcb5-More_more_Flower
+competition_id: pengchengcup
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2025-pengchengcup-quals
+  commit: 91ca4b3d349c39efc178f9d7271a8386ea210c8c
+  original_path: README.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: Challenge description extracted from the upstream README.md section (verbatim). Upstream repository stores challenge descriptions in README only; attachments may be published in GitHub Releases.

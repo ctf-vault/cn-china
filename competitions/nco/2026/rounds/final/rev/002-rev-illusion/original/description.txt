@@ -1,0 +1,5 @@
+> 当你开始怀疑一切时，答案也许就在眼前。
+
+flag 格式为 `NCO26{.*}`
+
+Challenge Type: StaticAttachment

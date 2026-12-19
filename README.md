@@ -26,6 +26,7 @@ An international competition hosted in China is not automatically in scope if it
 
 ```text
 competitions/  Competition metadata and challenge archives
+solvers/       Solver scripts and writeups (mirrors the competitions/ hierarchy)
 archives/      External archive source references
 schemas/       JSON Schema definitions
 templates/     Metadata templates

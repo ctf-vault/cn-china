@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: ccb-ciscn-2024-final-misc-004
+name: 第十七届 CISCN 决赛 Build
+slug: 006-ciscn-build
+original_name: 第十七届 CISCN 决赛 Build
+competition_id: ccb-ciscn
+edition_year: 2024
+division_id: null
+round_id: final
+category: misc
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/CTF-Archives/2024-CISCN-Finals-Build
+  commit: 9ead84a463b1ee9551f50a0ac0aa94197729c0ef
+  original_path: .
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

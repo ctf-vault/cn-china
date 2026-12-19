@@ -477,6 +477,245 @@
       }
     },
     {
+      "id": "bluehat",
+      "name": "BlueHat Cup National College Cybersecurity Skills Competition",
+      "organizer": "QiAnXin",
+      "url": "https://www.qianxin.com/bluehatcup/2023",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "forensics": 1,
+            "misc": 1,
+            "pwn": 2,
+            "rev": 2,
+            "web": 2
+          },
+          "challenge_count": 9,
+          "date_end": "2023-08-26",
+          "date_start": "2023-08-26",
+          "name": "BlueHat Cup National College Cybersecurity Skills Competition 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 9,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/bluehat/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "bytectf",
+      "name": "ByteCTF",
+      "organizer": "ByteDance Security and Risk Control Department",
+      "years": {
+        "2022": {
+          "archived": false,
+          "name": "ByteCTF 2022",
+          "refs": [],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bytectf/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ccb-ciscn",
+      "name": "CISCN / CCB National College Information Security Competition",
+      "organizer": "China Information Technology Security Evaluation Center; Steering Committee for Cyberspace Security Majors of Higher Education Institutions (MOE)",
+      "url": "https://www.ciscn.cn/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 2,
+            "web": 1
+          },
+          "challenge_count": 3,
+          "name": "CISCN / CCB National College Information Security Competition 2022",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ccb-ciscn/2022",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 11,
+            "forensics": 19,
+            "hardware": 1,
+            "misc": 13,
+            "pwn": 13,
+            "rev": 12,
+            "web": 18
+          },
+          "challenge_count": 87,
+          "name": "CISCN / CCB National College Information Security Competition 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 79,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 1,
+              "id": "semifinal",
+              "name": "Semifinal",
+              "type": "semifinal"
+            },
+            {
+              "challenge_count": 7,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/ccb-ciscn/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "ai": 3,
+            "crypto": 3,
+            "forensics": 6,
+            "misc": 4,
+            "pwn": 13,
+            "rev": 4,
+            "web": 24
+          },
+          "challenge_count": 57,
+          "name": "CISCN / CCB National College Information Security Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 32,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 8,
+              "id": "semifinal",
+              "name": "Semifinal",
+              "type": "semifinal"
+            },
+            {
+              "challenge_count": 17,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/ccb-ciscn/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "ai": 1,
+            "forensics": 2,
+            "misc": 9,
+            "web": 3
+          },
+          "challenge_count": 15,
+          "name": "CISCN / CCB National College Information Security Competition 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/ccb-ciscn/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ccsssc",
+      "name": "Software System Security Competition",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 20
+          },
+          "challenge_count": 20,
+          "name": "Software System Security Competition 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 10,
+              "id": "semifinal",
+              "name": "Semifinal",
+              "type": "semifinal"
+            },
+            {
+              "challenge_count": 10,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/ccsssc/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "chb",
+      "name": "Chuhui Cup Hubei Provincial Network and Data Security Practice Competition",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 1,
+            "misc": 4,
+            "pwn": 2,
+            "rev": 3
+          },
+          "challenge_count": 15,
+          "name": "Chuhui Cup Hubei Provincial Network and Data Security Practice Competition 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/chb/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "cryptoverse-ctf",
       "name": "Cryptoverse",
       "organizer": "Cryptoverse",
@@ -790,6 +1029,163 @@
       }
     },
     {
+      "id": "dfjk",
+      "name": "Dianfeng Geek Cybersecurity Skills Challenge",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "misc": 1,
+            "pwn": 1,
+            "web": 2
+          },
+          "challenge_count": 4,
+          "name": "Dianfeng Geek Cybersecurity Skills Challenge 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/dfjk/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ds-contest",
+      "name": "Data Security Competition",
+      "years": {
+        "2022": {
+          "archived": false,
+          "name": "Data Security Competition 2022",
+          "refs": [],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ds-contest/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "dynamic-misc",
+      "name": "Three-University League CTF",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "misc": 2
+          },
+          "challenge_count": 2,
+          "name": "Three-University League CTF 2022",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/dynamic-misc/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "energyctf",
+      "name": "Energy Cybersecurity Competition",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 6,
+            "misc": 9,
+            "pwn": 3,
+            "web": 9
+          },
+          "challenge_count": 31,
+          "name": "Energy Cybersecurity Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 31,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/energyctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "fjgys",
+      "name": "Fujian 3rd Industrial Internet Innovation Competition CTF",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "misc": 3,
+            "rev": 2
+          },
+          "challenge_count": 6,
+          "name": "Fujian 3rd Industrial Internet Innovation Competition CTF 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/fjgys/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "fjsdxssjan",
+      "name": "Fujian Provincial College Students Data Security Competition - Skills Practice Contest",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "misc": 5,
+            "pwn": 2,
+            "rev": 1,
+            "web": 1
+          },
+          "challenge_count": 10,
+          "name": "Fujian Provincial College Students Data Security Competition - Skills Practice Contest 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 10,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/fjsdxssjan/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "gactf",
       "name": "GACTF",
       "organizer": "Polaris",
@@ -827,6 +1223,338 @@
             }
           ],
           "slug": "competitions/gactf/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "gujianshan",
+      "name": "Gujianshan National College Network Attack-Defense Competition",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 5,
+            "pwn": 3,
+            "rev": 5
+          },
+          "challenge_count": 17,
+          "name": "Gujianshan National College Network Attack-Defense Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/gujianshan/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hgame",
+      "name": "HGAME CTF",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 13,
+            "web": 4
+          },
+          "challenge_count": 17,
+          "name": "HGAME CTF 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "id": "week1",
+              "name": "Week1",
+              "type": "other"
+            },
+            {
+              "challenge_count": 5,
+              "id": "week2",
+              "name": "Week2",
+              "type": "other"
+            },
+            {
+              "challenge_count": 3,
+              "id": "week3",
+              "name": "Week3",
+              "type": "other"
+            },
+            {
+              "challenge_count": 2,
+              "id": "week4",
+              "name": "Week4",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hgame/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hk-cert-ctf",
+      "name": "HKCERT CTF",
+      "organizer": "Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT)",
+      "url": "https://ctf.hkcert.org/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 9,
+            "misc": 11,
+            "pwn": 9,
+            "rev": 11,
+            "web": 11
+          },
+          "challenge_count": 51,
+          "date_end": "2025-12-21",
+          "date_start": "2025-12-19",
+          "name": "HKCERT CTF 2025",
+          "refs": [
+            {
+              "title": "CTFtime event 2998 (HKCERT CTF 2025 Qualifying Round)",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2998/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 51,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/hk-cert-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "icgsc",
+      "name": "Industrial Information Security Skills Competition",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "misc": 2,
+            "rev": 1,
+            "web": 2
+          },
+          "challenge_count": 6,
+          "name": "Industrial Information Security Skills Competition 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/icgsc/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "ai": 3
+          },
+          "challenge_count": 3,
+          "name": "Industrial Information Security Skills Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/icgsc/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 6,
+            "pwn": 1,
+            "rev": 4
+          },
+          "challenge_count": 16,
+          "name": "Industrial Information Security Skills Competition 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/icgsc/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "iscc",
+      "name": "ISCC Information Security and Countermeasures Contest",
+      "organizer": "Information System and Security & Countermeasures Experimental Center (ISCC), Beijing Institute of Technology",
+      "url": "https://www.isclab.org.cn/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "misc": 4,
+            "mobile": 2,
+            "pwn": 3,
+            "rev": 2
+          },
+          "challenge_count": 11,
+          "name": "ISCC Information Security and Countermeasures Contest 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/iscc/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "misc": 12,
+            "mobile": 4,
+            "pwn": 11,
+            "rev": 11,
+            "web": 10
+          },
+          "challenge_count": 48,
+          "name": "ISCC Information Security and Countermeasures Contest 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 48,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/iscc/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "ISCC Information Security and Countermeasures Contest 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/iscc/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "jksn",
+      "name": "Geek Youth Challenge",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 14,
+            "misc": 19,
+            "pwn": 1,
+            "rev": 10,
+            "web": 14
+          },
+          "challenge_count": 58,
+          "date_end": "2025-08-29",
+          "date_start": "2025-07-19",
+          "name": "Geek Youth Challenge 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 57,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 1,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/jksn/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "web": 1
+          },
+          "challenge_count": 1,
+          "name": "Geek Youth Challenge 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/jksn/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "jswa",
+      "name": "Jiangsu Provincial College Students Cyberspace Security Knowledge and Skills Competition",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "misc": 2,
+            "pwn": 1,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 10,
+          "name": "Jiangsu Provincial College Students Cyberspace Security Knowledge and Skills Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 10,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/jswa/2025",
           "status": "completed"
         }
       }
@@ -952,6 +1680,86 @@
       }
     },
     {
+      "id": "lanqiaocup",
+      "name": "Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category",
+      "url": "https://www.lanqiao.cn/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "misc": 2
+          },
+          "challenge_count": 3,
+          "name": "Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/lanqiaocup/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 2,
+            "osint": 1,
+            "rev": 2,
+            "web": 5
+          },
+          "challenge_count": 13,
+          "name": "Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/lanqiaocup/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "ai": 2,
+            "crypto": 6,
+            "forensics": 4,
+            "osint": 2,
+            "rev": 2,
+            "web": 8
+          },
+          "challenge_count": 24,
+          "name": "Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 12,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/lanqiaocup/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "lilacctf",
       "name": "LilacCTF",
       "organizer": "Lilac",
@@ -992,6 +1800,101 @@
             }
           ],
           "slug": "competitions/lilacctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "longjiancup",
+      "name": "Longjian Cup Cybersecurity Competition",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "name": "Longjian Cup Cybersecurity Competition 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/longjiancup/2023",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 15,
+            "pwn": 4,
+            "rev": 2,
+            "web": 4
+          },
+          "challenge_count": 28,
+          "name": "Longjian Cup Cybersecurity Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 28,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/longjiancup/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "mdb",
+      "name": "Mindun Cup CTF",
+      "years": {
+        "2022": {
+          "archived": false,
+          "name": "Mindun Cup CTF 2022",
+          "refs": [],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/mdb/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "meituan",
+      "name": "Meituan University CTF",
+      "organizer": "Meituan",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 3,
+            "web": 2
+          },
+          "challenge_count": 5,
+          "name": "Meituan University CTF 2022",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/meituan/2022",
           "status": "completed"
         }
       }
@@ -1296,6 +2199,41 @@
       }
     },
     {
+      "id": "nco",
+      "name": "NCO National Team Selection",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 9,
+            "forensics": 9,
+            "pwn": 9,
+            "rev": 9,
+            "web": 9
+          },
+          "challenge_count": 45,
+          "name": "NCO National Team Selection 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 15,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/nco/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "nctf",
       "name": "NCTF",
       "organizer": "X1cT34m",
@@ -1337,6 +2275,340 @@
             }
           ],
           "slug": "competitions/nctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "nest-ctf",
+      "name": "Qiangwang Challenge on Cyber Mimic Defense",
+      "organizer": "LoveFromMimic",
+      "url": "https://nest.pmlabs.com.cn/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 7,
+            "pwn": 5,
+            "rev": 3,
+            "web": 4
+          },
+          "challenge_count": 24,
+          "date_end": "2026-11-01",
+          "date_start": "2026-10-31",
+          "name": "Qiangwang Challenge on Cyber Mimic Defense 2026",
+          "refs": [
+            {
+              "title": "CTFtime event 3459 (2026 Qiangwang Challenge on Cyber Mimic Defense Qualification)",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3459/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/nest-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "newstar",
+      "name": "NewStar CTF",
+      "url": "https://newstar.wiki/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 21,
+            "misc": 26,
+            "pwn": 21,
+            "rev": 29,
+            "web": 26
+          },
+          "challenge_count": 123,
+          "name": "NewStar CTF 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 123,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/newstar/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "nisa",
+      "name": "NISA 2023 CTF",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "name": "NISA 2023 CTF 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nisa/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "omctf",
+      "name": "University Network Security Management and Operations Competition (OMCTF)",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 1
+          },
+          "challenge_count": 1,
+          "name": "University Network Security Management and Operations Competition (OMCTF) 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/omctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "openharmony",
+      "name": "OpenHarmony CTF Special Competition",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 1
+          },
+          "challenge_count": 1,
+          "name": "OpenHarmony CTF Special Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/openharmony/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "pandacup",
+      "name": "Panda Cup CTF (Sichuan)",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 1
+          },
+          "challenge_count": 1,
+          "name": "Panda Cup CTF (Sichuan) 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pandacup/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "pengchengcup",
+      "name": "Pengcheng Cup Federated Cyber Range Cooperation Attack-Defense Exercise",
+      "url": "https://www.pcl.ac.cn/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "pwn": 4,
+            "rev": 7,
+            "web": 6
+          },
+          "challenge_count": 23,
+          "name": "Pengcheng Cup Federated Cyber Range Cooperation Attack-Defense Exercise 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 23,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/pengchengcup/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 9,
+            "pwn": 6,
+            "rev": 7,
+            "web": 5
+          },
+          "challenge_count": 33,
+          "name": "Pengcheng Cup Federated Cyber Range Cooperation Attack-Defense Exercise 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 33,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/pengchengcup/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "qwbs",
+      "name": "Qiangwang Cup National Cybersecurity Challenge",
+      "organizer": "Henan Cyberspace Administration; Henan Provincial Department of Education; Zhengzhou Municipal People's Government; PLA Information Engineering University; Zhengzhou University; Cyber Security Association of China",
+      "url": "https://www.qiangwangbei.com/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 16,
+            "pwn": 10,
+            "rev": 9,
+            "web": 3
+          },
+          "challenge_count": 44,
+          "name": "Qiangwang Cup National Cybersecurity Challenge 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 44,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/qwbs/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 7,
+            "pwn": 6,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 31,
+          "name": "Qiangwang Cup National Cybersecurity Challenge 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 31,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/qwbs/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 10,
+            "pwn": 10,
+            "rev": 5,
+            "uncategorized": 1,
+            "web": 8
+          },
+          "challenge_count": 39,
+          "name": "Qiangwang Cup National Cybersecurity Challenge 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 38,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 1,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/qwbs/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 19,
+            "pwn": 20,
+            "rev": 5,
+            "web": 11
+          },
+          "challenge_count": 61,
+          "name": "Qiangwang Cup National Cybersecurity Challenge 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 41,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 20,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/qwbs/2026",
           "status": "completed"
         }
       }
@@ -1992,6 +3264,122 @@
       }
     },
     {
+      "id": "sdnsisc",
+      "name": "Shandong Provincial College Students Cybersecurity Skills Competition",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "misc": 2,
+            "rev": 2,
+            "web": 2
+          },
+          "challenge_count": 9,
+          "name": "Shandong Provincial College Students Cybersecurity Skills Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 9,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/sdnsisc/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "shangmicup",
+      "name": "Shangmi Cup Cryptographic Application Security Challenge",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "name": "Shangmi Cup Cryptographic Application Security Challenge 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/shangmicup/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "shenyang-car",
+      "name": "China (Shenyang) Intelligent Connected Vehicle Competition - Tianrongxin Cup Information Security Attack-Defense Contest",
+      "organizer": "Tianrongxin (Topsec)",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "misc": 4,
+            "pwn": 3,
+            "rev": 2,
+            "web": 1
+          },
+          "challenge_count": 12,
+          "date_end": "2023-07-09",
+          "date_start": "2023-07-09",
+          "name": "China (Shenyang) Intelligent Connected Vehicle Competition - Tianrongxin Cup Information Security Attack-Defense Contest 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/shenyang-car/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "shuxincup",
+      "name": "Shuxin Cup Data Security Competition",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 53
+          },
+          "challenge_count": 53,
+          "name": "Shuxin Cup Data Security Competition 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 49,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 4,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/shuxincup/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "starctf",
       "name": "*CTF",
       "organizer": "******",
@@ -2345,6 +3733,155 @@
       }
     },
     {
+      "id": "unclassified-single-challenge",
+      "name": "Unclassified Single-Challenge Repositories",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "misc": 1,
+            "uncategorized": 5
+          },
+          "challenge_count": 6,
+          "name": "Unclassified Single-Challenge Repositories 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/unclassified-single-challenge/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "vnctf",
+      "name": "VNCTF",
+      "organizer": "V&N Team",
+      "url": "https://vnteam.cn/vnctf/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 1
+          },
+          "challenge_count": 1,
+          "name": "VNCTF 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/vnctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "wbq",
+      "name": "Wanqu Cup Cybersecurity Competition",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 4,
+            "pwn": 4,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 16,
+          "name": "Wanqu Cup Cybersecurity Competition 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/wbq/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "ai": 11,
+            "crypto": 5,
+            "misc": 7,
+            "pwn": 11,
+            "rev": 5,
+            "web": 15
+          },
+          "challenge_count": 54,
+          "name": "Wanqu Cup Cybersecurity Competition 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 33,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 21,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/wbq/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "wdb",
+      "name": "Wangding Cup Cybersecurity Competition",
+      "url": "https://www.wangdingcup.com/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 11,
+            "pwn": 6,
+            "rev": 6,
+            "uncategorized": 2,
+            "web": 2
+          },
+          "challenge_count": 34,
+          "name": "Wangding Cup Cybersecurity Competition 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 32,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 2,
+              "id": "semifinal",
+              "name": "Semifinal",
+              "type": "semifinal"
+            }
+          ],
+          "slug": "competitions/wdb/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "wmctf",
       "name": "WMCTF",
       "organizer": "W&M",
@@ -2505,6 +4042,215 @@
             }
           ],
           "slug": "competitions/xctf-dubhectf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "xhlj",
+      "name": "West Lake Lunjian Cyber Security Skills Competition",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "pwn": 3,
+            "web": 3
+          },
+          "challenge_count": 11,
+          "name": "West Lake Lunjian Cyber Security Skills Competition 2022",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/xhlj/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 1
+          },
+          "challenge_count": 1,
+          "name": "West Lake Lunjian Cyber Security Skills Competition 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/xhlj/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ycb",
+      "name": "Yangcheng Cup Greater Bay Area Cybersecurity Competition",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "ai": 2,
+            "crypto": 4,
+            "forensics": 3,
+            "misc": 6,
+            "pwn": 5,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 31,
+          "name": "Yangcheng Cup Greater Bay Area Cybersecurity Competition 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 31,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ycb/2024",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "ai": 1,
+            "misc": 5,
+            "pwn": 11,
+            "rev": 2,
+            "web": 6
+          },
+          "challenge_count": 25,
+          "name": "Yangcheng Cup Greater Bay Area Cybersecurity Competition 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 25,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/ycb/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "zeekr",
+      "name": "Zeekr Global Automotive Cybersecurity Challenge",
+      "organizer": "Zeekr (Geely)",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 14
+          },
+          "challenge_count": 14,
+          "name": "Zeekr Global Automotive Cybersecurity Challenge 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/zeekr/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "zjsdxs",
+      "name": "Zhejiang Provincial College Students Network and Information Security Competition",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "misc": 3,
+            "rev": 4,
+            "web": 1
+          },
+          "challenge_count": 11,
+          "name": "Zhejiang Provincial College Students Network and Information Security Competition 2023",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/zjsdxs/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 4,
+            "misc": 10,
+            "pwn": 6,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 37,
+          "name": "Zhejiang Provincial College Students Network and Information Security Competition 2024",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 17,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/zjsdxs/2024",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "ai": 3,
+            "crypto": 3,
+            "forensics": 2,
+            "misc": 5,
+            "pwn": 4,
+            "rev": 4,
+            "web": 4
+          },
+          "challenge_count": 25,
+          "name": "Zhejiang Provincial College Students Network and Information Security Competition 2026",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 25,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/zjsdxs/2026",
           "status": "completed"
         }
       }

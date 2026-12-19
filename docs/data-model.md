@@ -80,3 +80,7 @@ Every record has `schema_version` `"1.0"`. Quote it in YAML so it stays a string
 ## Unknown data
 
 Use YAML `null` for unknown scalar values. Use the documented `unknown` enum for fields where the schema defines it. Do not guess. Do not use an empty string as a placeholder.
+
+## Solvers
+
+Solver scripts and writeups are stored under the top-level `solvers/` directory (a sibling of `competitions/`) using the same path hierarchy as the challenge directory, e.g. `solvers/<competition-id>/<year>/rounds/<round-id>/<category>/<slug>/`.
